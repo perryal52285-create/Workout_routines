@@ -1,0 +1,76 @@
+{
+  "package": "Workout_routines",
+  "owner": "Alex",
+  "purpose": "Structured workout knowledge base for the Jarvis home-assistant. Fetch the files in data/ and query by field to program training, answer questions, and build sessions.",
+  "schema_version": "1.0",
+  "generated": "2026-06-05",
+  "level": "advanced",
+  "base_url_hint": "Raw files served from the repo root. Fetch via https://raw.githubusercontent.com/perryal52285-create/Workout_routines/main/<filename>.",
+  "files": [
+    {
+      "path": "athlete_profile.json",
+      "type": "profile",
+      "summary": "Alex's training history, programs followed (Mind Pump MAPS Anabolic + Cardio, PPL hybrid, Landmine), representative lifts, conditioning baseline, 2026 goals, and notes for programming.",
+      "root_keys": ["athlete", "programs_followed", "representative_lifts", "established_movement_patterns", "conditioning_baseline", "stated_goals_2026", "daily_principles", "training_notes_for_jarvis"]
+    },
+    {
+      "path": "boxing_muaythai.json",
+      "type": "drill_catalog",
+      "summary": "Boxing/Muay Thai mobility drills (12) and round-based cardio/conditioning drills (16).",
+      "arrays": ["mobility_drills", "conditioning_drills"],
+      "entry_count": 28
+    },
+    {
+      "path": "vo2max.json",
+      "type": "protocol_catalog",
+      "summary": "13 VO2 max protocols (Norwegian 4x4, Billat 30/30, Tabata, 5x3, Gibala SIT, 30-15 IFT-based, sled/bike/row/stair/hill/sport-specific) with zone reference and weekly guidance.",
+      "arrays": ["protocols"],
+      "entry_count": 13
+    },
+    {
+      "path": "accessory_prehab.json",
+      "type": "drill_catalog",
+      "summary": "69 accessory/prehab exercises grouped by region.",
+      "grouped_under": "groups",
+      "groups": {
+        "rotator_cuff_shoulder": 12,
+        "hip_flexor": 10,
+        "lower_back": 12,
+        "ankle": 10,
+        "wrist_grip": 11,
+        "core": 14
+      },
+      "entry_count": 69
+    }
+  ],
+  "entry_schema": {
+    "note": "Drill/exercise objects share a common shape so Jarvis can parse uniformly.",
+    "fields": {
+      "id": "stable unique id (prefixes: bmt_mob_, bmt_con_, vo2_, acc_rc_, acc_hf_, acc_lb_, acc_ank_, acc_wg_, acc_core_)",
+      "name": "display name",
+      "focus": "array of target qualities/muscles",
+      "equipment": "array of required equipment",
+      "prescription": "object: sets/reps or rounds/work/rest/tempo/intensity/load (fields vary by drill type)",
+      "execution": "how to perform it",
+      "coaching_cues": "array of key cues",
+      "progression": "how to make it harder",
+      "regression": "how to make it easier",
+      "common_faults": "array (where applicable)",
+      "carryover": "sport relevance (where applicable)",
+      "caution": "safety note (where applicable)"
+    }
+  },
+  "suggested_queries_for_jarvis": [
+    "Give me a boxing conditioning round circuit -> data/boxing_muaythai.json conditioning_drills",
+    "Build a VO2 max session this week -> data/vo2max.json protocols (start with vo2_001 Norwegian 4x4)",
+    "My shoulder feels off, give me cuff prehab -> data/accessory_prehab.json groups.rotator_cuff_shoulder",
+    "Warm up my hips and ankles before kicks -> mobility_drills + groups.hip_flexor + groups.ankle",
+    "What does Alex usually lift -> data/athlete_profile.json representative_lifts"
+  ],
+  "programming_tips": [
+    "Pair no more than 2 hard conditioning/VO2 sessions per week given concurrent lifting.",
+    "Use mobility_drills + a few accessory items as warm-ups; use 1-2 accessory items as finishers.",
+    "Respect 24-48h between hard VO2 work and heavy leg days.",
+    "Progress one variable at a time (load, reps, work-interval time, or rest reduction)."
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "category": "vo2max",
+  "level": "advanced",
+  "description": "VO2 max development protocols. The core principle: accumulate time at or near 90-100% of HRmax / VO2max. Long intervals (3-5 min) maximize time at VO2max; short intervals (15-30s) allow very high power with manageable fatigue. Most protocols can be run on any modality (run, bike, row, ski-erg, assault bike, or sport-specific work like shadowbox/bag).",
+  "training_zones_reference": {
+    "method": "% of HRmax (estimate HRmax ~= 208 - 0.7*age, or use a tested max)",
+    "zone_5_vo2max": "90-100% HRmax - the target intensity for VO2 work",
+    "zone_2_base": "60-70% HRmax - aerobic base that supports recovery between intervals",
+    "rpe_anchor": "VO2 work feels 8-9.5/10; you can speak only 1-2 words"
+  },
+  "weekly_guidance": {
+    "frequency": "2 dedicated VO2 sessions/week is plenty for an advanced lifter also doing combat conditioning and resistance training",
+    "placement": "Separate hard VO2 work from heavy leg days by 24-48h; pair with an aerobic base day or easy roadwork",
+    "progression_model": "Add 1 interval or 30-60s of work-interval time per week for 3-4 weeks, then deload one week"
+  },
+  "protocols": [
+    {
+      "id": "vo2_001",
+      "name": "Norwegian 4x4",
+      "type": "long intervals",
+      "focus": ["maximize time at VO2max", "central (cardiac) adaptation"],
+      "modality": ["run", "bike", "row", "ski-erg", "incline treadmill", "shadowbox"],
+      "prescription": {
+        "warmup": "5-10 min building to ~70% HRmax",
+        "work": "4 x 4 min at 90-95% HRmax",
+        "recovery": "3 min active at 60-70% HRmax between intervals",
+        "cooldown": "5 min easy",
+        "total": "~35 min"
+      },
+      "execution": "Four 4-minute efforts where HR climbs into and holds 90-95% HRmax by the 2nd minute of each interval. Recovery is active, not a full stop.",
+      "evidence": "Developed at NTNU (Norway); the most-studied VO2max HIIT protocol, ~7-10% VO2max gains over ~8 weeks.",
+      "coaching_cues": ["Pace interval 1 so you can repeat interval 4", "It's normal to only reach target HR mid-interval", "Don't sprint the start"],
+      "progression": "Build pace at the same HR over weeks; advanced athletes can extend to 5x4",
+      "regression": "3x4 or 4x3"
+    },
+    {
+      "id": "vo2_002",
+      "name": "Billat 30/30",
+      "type": "short intervals",
+      "focus": ["high time at VO2max with lower perceived fatigue"],
+      "modality": ["run", "bike", "row", "assault bike"],
+      "prescription": {
+        "warmup": "10 min",
+        "work": "30s at velocity/power at VO2max (vVO2max, ~95-100%)",
+        "recovery": "30s at 50% of that velocity/power",
+        "sets": "12-20 reps (1-2 blocks)",
+        "cooldown": "5 min"
+      },
+      "execution": "Alternate 30s hard / 30s easy at vVO2max. HR stays elevated near max across the whole set because recoveries are short and active.",
+      "evidence": "Veronique Billat's research; accumulates large total time near VO2max with high repeatability.",
+      "coaching_cues": ["Use a pace you can hold for all reps", "Active recovery, never a stop", "End the set when pace drops off"],
+      "progression": "Add reps or extend to 2 blocks with 3-4 min between",
+      "regression": "10-12 reps"
+    },
+    {
+      "id": "vo2_003",
+      "name": "Tabata Protocol",
+      "type": "supramaximal short intervals",
+      "focus": ["anaerobic + aerobic power", "time-efficient"],
+      "modality": ["bike", "assault bike", "row", "shadowbox", "burpees"],
+      "prescription": {
+        "warmup": "8-10 min",
+        "work": "20s all-out (~170% VO2max effort)",
+        "recovery": "10s rest",
+        "sets": "8 (4 min total)",
+        "cooldown": "5 min"
+      },
+      "execution": "Eight rounds of 20s maximal effort / 10s rest. Brutal and brief; one or two blocks max.",
+      "evidence": "Tabata et al. 1996; improved both aerobic and anaerobic capacity in trained subjects.",
+      "coaching_cues": ["Truly maximal on the 20s", "Pick a modality you can safely max out", "Stop if power collapses"],
+      "progression": "Add a 2nd block after 4-5 min rest",
+      "regression": "6 rounds"
+    },
+    {
+      "id": "vo2_004",
+      "name": "5x3 Long Intervals",
+      "type": "long intervals",
+      "focus": ["time at VO2max", "pacing under fatigue"],
+      "modality": ["run", "row", "bike"],
+      "prescription": {
+        "warmup": "10 min",
+        "work": "5 x 3 min at ~92-95% HRmax",
+        "recovery": "2-3 min easy",
+        "cooldown": "5 min"
+      },
+      "execution": "Slightly shorter, more numerous intervals than 4x4 - useful when you want more reps and a touch more intensity per rep.",
+      "coaching_cues": ["Even splits across all 5", "Hard but repeatable", "Active recoveries"],
+      "progression": "6x3 or trim recovery to 2 min",
+      "regression": "4x3"
+    },
+    {
+      "id": "vo2_005",
+      "name": "Gibala / Modified Wingate Intervals",
+      "type": "sprint interval training (SIT)",
+      "focus": ["maximal aerobic + anaerobic power"],
+      "modality": ["bike", "assault bike"],
+      "prescription": {
+        "warmup": "10 min",
+        "work": "60s near-max (~90-100% peak power)",
+        "recovery": "75s easy",
+        "sets": "8-10",
+        "cooldown": "5 min"
+      },
+      "execution": "Practical Gibala-style 1-minute hard / 75s easy intervals - high stimulus, more tolerable than full Wingates.",
+      "evidence": "Gibala et al.; potent VO2max and metabolic gains with low total volume.",
+      "coaching_cues": ["Hold power across all reps", "Spin easy on recovery", "Cut the set if power tanks"],
+      "progression": "Add reps or shorten recovery to 60s",
+      "regression": "6 reps"
+    },
+    {
+      "id": "vo2_006",
+      "name": "30-15 IFT-based Intervals",
+      "type": "short shuttle intervals",
+      "focus": ["sport-specific aerobic power", "change of direction"],
+      "modality": ["shuttle run (40m course)"],
+      "prescription": {
+        "warmup": "10 min + a few build-ups",
+        "work": "30s shuttle running at a % of VIFT",
+        "recovery": "15s walk",
+        "sets": "scale total work time to 12-20 min",
+        "cooldown": "5 min"
+      },
+      "execution": "Run 30s shuttles over a 40m course interspersed with 15s walks. Prescribe intensity off VIFT (the final speed reached in the 30-15 Intermittent Fitness Test) for tight individualization.",
+      "evidence": "Buchheit's 30-15 IFT; VIFT individualizes run-based HIIT for intermittent-sport athletes - ideal for combat sports.",
+      "coaching_cues": ["Use cones/beeps to control pace", "Include the direction changes", "Walk - don't stop - on recovery"],
+      "progression": "Increase % of VIFT or total duration",
+      "regression": "Reduce speed % and total time"
+    },
+    {
+      "id": "vo2_007",
+      "name": "Assault Bike VO2 Ladder",
+      "type": "mixed intervals",
+      "focus": ["aerobic power", "low-impact"],
+      "modality": ["assault bike"],
+      "prescription": {
+        "warmup": "8 min",
+        "work": "1-2-3-2-1 min hard (~90% HRmax)",
+        "recovery": "equal-time easy after each",
+        "cooldown": "5 min"
+      },
+      "execution": "Pyramid the work-interval length up and back down with equal active recovery; great VO2 stimulus with minimal joint load.",
+      "coaching_cues": ["Negative-split the longer rungs", "Full arm drive", "Settle HR before the next rung"],
+      "progression": "Run the ladder twice / reduce recovery",
+      "regression": "1-2-1 ladder"
+    },
+    {
+      "id": "vo2_008",
+      "name": "Rowing 500m Repeats",
+      "type": "long-ish intervals",
+      "focus": ["aerobic power", "full-body"],
+      "modality": ["rowing erg"],
+      "prescription": {
+        "warmup": "10 min",
+        "work": "5-6 x 500m near time-trial pace",
+        "recovery": "2-3 min easy paddle",
+        "cooldown": "5 min"
+      },
+      "execution": "Repeat 500m efforts ~3-5s/500m slower than all-out 500 pace; each ~1:40-2:00 places you near VO2max.",
+      "coaching_cues": ["Consistent split across reps", "Legs-back-arms sequence", "Don't fly-and-die rep 1"],
+      "progression": "Add a rep or hold a faster target split",
+      "regression": "4 reps / longer rest"
+    },
+    {
+      "id": "vo2_009",
+      "name": "Treadmill Incline VO2 Intervals",
+      "type": "long intervals",
+      "focus": ["VO2max", "lower impact than flat sprints"],
+      "modality": ["treadmill"],
+      "prescription": {
+        "warmup": "8-10 min",
+        "work": "4-5 x 3-4 min at a speed/incline driving 90-95% HRmax",
+        "recovery": "2-3 min walk",
+        "cooldown": "5 min"
+      },
+      "execution": "Use incline (4-8%) plus moderate speed to hit VO2max with less pounding than flat running - friendly for a heavier, muscular athlete.",
+      "coaching_cues": ["Let the incline raise HR, not just speed", "Tall posture", "Step off to the rails to recover"],
+      "progression": "Raise incline or speed at the same HR",
+      "regression": "3 intervals"
+    },
+    {
+      "id": "vo2_010",
+      "name": "Sled Push VO2 Intervals",
+      "type": "mixed power-endurance",
+      "focus": ["aerobic + anaerobic power", "leg drive", "low eccentric stress"],
+      "modality": ["sled"],
+      "prescription": {
+        "warmup": "8 min + 2 build-up pushes",
+        "work": "8-10 x 20-30m moderate-heavy push at high turnover",
+        "recovery": "60-90s walk back",
+        "cooldown": "5 min"
+      },
+      "execution": "Repeated fast sled pushes keep HR very high with almost no eccentric loading - excellent VO2 stimulus that spares the joints. Builds on Alex's existing sled base.",
+      "coaching_cues": ["Low body angle, fast feet", "Drive continuously", "Keep rest short enough to stay elevated"],
+      "progression": "Add reps or load; shorten rest",
+      "regression": "Lighter sled, 6 reps"
+    },
+    {
+      "id": "vo2_011",
+      "name": "Stair / StepMill VO2 Blocks",
+      "type": "long intervals",
+      "focus": ["aerobic power", "leg endurance"],
+      "modality": ["StairMaster / StepMill"],
+      "prescription": {
+        "warmup": "8 min",
+        "work": "4 x 4 min at hard climbing pace (~90% HRmax)",
+        "recovery": "3 min slow step",
+        "cooldown": "5 min"
+      },
+      "execution": "Climb at a pace that drives HR to target by minute 2; do not hold the rails during work intervals. Familiar from MAPS Cardio Phase III.",
+      "coaching_cues": ["Tall posture, full steps", "Hands off the rails on work", "Even effort"],
+      "progression": "Raise pace at same HR / add an interval",
+      "regression": "3 intervals or shorter blocks"
+    },
+    {
+      "id": "vo2_012",
+      "name": "Flat Sprint Repeats (Repeat-Sprint Ability)",
+      "type": "short maximal intervals",
+      "focus": ["anaerobic power", "repeat-sprint capacity"],
+      "modality": ["track / turf"],
+      "prescription": {
+        "warmup": "12 min + strides",
+        "work": "10-12 x 60-100m near-max",
+        "recovery": "60-90s walk",
+        "cooldown": "8 min easy"
+      },
+      "execution": "Repeated near-maximal sprints with incomplete recovery to train repeat-sprint ability; build volume gradually to protect hamstrings.",
+      "coaching_cues": ["Thorough warm-up is mandatory", "Relax the face and shoulders", "Stop if mechanics break down"],
+      "progression": "Add reps or extend to 120m",
+      "regression": "6-8 reps / fuller recovery",
+      "caution": "Higher hamstring injury risk - only when well warmed and fresh"
+    },
+    {
+      "id": "vo2_013",
+      "name": "Sport-Specific VO2 (Shadowbox/Bag 4x4)",
+      "type": "long intervals",
+      "focus": ["VO2max with skill transfer"],
+      "modality": ["shadowbox", "heavy bag"],
+      "prescription": {
+        "warmup": "dynamic shadowbox flow 5 min",
+        "work": "4 x 4 min continuous hard output (~90-95% HRmax)",
+        "recovery": "3 min light footwork",
+        "cooldown": "5 min"
+      },
+      "execution": "Apply the 4x4 structure to continuous striking + footwork so the VO2 stimulus is delivered through fight movement. See bmt_con_005.",
+      "coaching_cues": ["Output high enough to hold target HR", "Keep technique clean", "Active recovery only"],
+      "progression": "Add a 5th round",
+      "regression": "3 rounds / longer recovery"
+    }
+  ]
+}

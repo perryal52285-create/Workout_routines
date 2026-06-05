@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "generated": "2026-06-05",
+  "athlete": {
+    "name": "Alex",
+    "training_age": "experienced (multi-year resistance training history)",
+    "level": "advanced",
+    "primary_style": "bodybuilding / strength hypertrophy split, transitioning toward combat-sport conditioning",
+    "source": "Consolidated from Google Drive workout logs, routines, and program PDFs"
+  },
+  "programs_followed": [
+    {
+      "name": "Mind Pump MAPS Anabolic (Trigger Sessions)",
+      "structure": "Foundational lifting days + short band-based 'trigger sessions' (bodyweight squats, band curls, band hammer curls, band tricep extensions, band shrugs, band rows, band chest press) performed between main sessions",
+      "evidence": "Recurring 'Trigger Sessions' blocks across workout log"
+    },
+    {
+      "name": "Mind Pump MAPS Cardio (2022)",
+      "structure": "3 phases x 3 weeks. Priming (combat stretch, 90/90, wall press, sled work, carries, cable chops, planks) + workout sessions blending strength giant-sets with steady-state and sprint cardio (2500m row, stationary bike 15s sprint / 45s slow x 10 min, StairMaster).",
+      "objective": "Build work capacity and conditioning alongside muscle"
+    },
+    {
+      "name": "Push / Pull / Legs + Upper/Lower hybrid",
+      "structure": "Rotating sessions: squat-focused leg day, deadlift/back day, chest/shoulder/arm days, with supersets for arms and dedicated calf + hanging leg raise finishers"
+    },
+    {
+      "name": "Landmine 4 Aesthetics (supplemental)",
+      "structure": "Landmine-based accessory/aesthetic program (reference PDF in Drive)"
+    }
+  ],
+  "representative_lifts": {
+    "note": "Best/working numbers observed across logs (lbs unless noted). Use as baseline for load prescription.",
+    "barbell_squat": {"working": "140-165 x10", "top_set": "260 x3 (5x2-5 wave)"},
+    "front_squat": {"note": "programmed 3x8-12"},
+    "leg_press_machine": "415 x6",
+    "deadlift": {"working": "150-190 x10", "romanian": "275 x6"},
+    "incline_barbell_press": {"working": "75-85 x10", "top_set": "170"},
+    "bench_press": {"working": "140-150", "top_set": "165"},
+    "dumbbell_chest_press": "50 x10",
+    "barbell_row": "120-140 x6-10",
+    "barbell_shrug": "205-230 x10",
+    "dumbbell_shrug": "75 x12-15",
+    "chin_ups": "bodyweight +/- assisted, 6-9 reps",
+    "arnold_press": "30 x8-10",
+    "barbell_curl": "60-65 x8-10",
+    "skull_crusher": "60 x8",
+    "standing_calf_raise": "205-375",
+    "seated_calf_raise": "240-617 (machine stack)"
+  },
+  "established_movement_patterns": [
+    "Barbell back squat", "Front squat", "Romanian deadlift", "Conventional deadlift",
+    "Incline barbell press", "Flat bench press", "Dumbbell chest press", "Arnold press",
+    "Overhead/Z-press", "Barbell row", "Cable row", "Lat pulldown", "Chin-up/pull-up",
+    "Dumbbell pullover", "Lateral & rear delt raises", "Barbell & dumbbell curls",
+    "Skull crusher / overhead extension", "Standing & seated calf raise", "Hanging leg raise",
+    "Sled drive/pull", "Loaded carries", "Cable chop", "Plank"
+  ],
+  "conditioning_baseline": {
+    "modalities_used": ["Rowing erg (2500m for time)", "Stationary bike sprints (15s/45s x10)", "Elliptical 30 min", "StairMaster/StepMill", "Incline speed walk", "Sled drive/pull/drag"],
+    "interval_template_from_maps_cardio": "15-second hard sprint followed by 45-second easy, repeated for 10 minutes"
+  },
+  "stated_goals_2026": [
+    "Boxing / Muay Thai mobility and cardio capacity",
+    "VO2 max development (priority focus)",
+    "Rotator cuff health and shoulder strength",
+    "Hip flexor, lower back, ankle, wrist/grip strength",
+    "Strong foundational core"
+  ],
+  "daily_principles": {
+    "source": "Daily Routine.docx",
+    "morning": ["Meditation", "Get ready for the day", "Reach out / connect with friends", "Say something positive to someone"],
+    "general": ["Complete mundane home tasks", "Meet or exceed assigned tasks (avoid overcommitting)", "Be kind", "Stay connected with people who matter"]
+  },
+  "training_notes_for_jarvis": [
+    "Alex responds well to giant sets, supersets, and short between-session 'trigger' work.",
+    "Already conditioned to sled work, carries, and row/bike sprint intervals - safe to program advanced conditioning.",
+    "Pivot priority: add combat-sport mobility/cardio and VO2 max work WITHOUT abandoning the hypertrophy base.",
+    "Prehab/accessory (shoulders, hips, low back, ankles, wrists, core) should be woven in as warmups, trigger sessions, and finishers."
+  ]
+}
