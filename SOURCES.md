@@ -12,6 +12,7 @@
 6. **`athlete_profile.json`** — training history + programs followed (MAPS Anabolic Trigger Sessions, MAPS Cardio 2022, Landmine 4 Aesthetics, PPL/UL). Representative lifts = load baselines.
 7. **`boxing_muaythai.json`**, **`vo2max.json`** (13 protocols), **`accessory_prehab.json`** (69 drills) — conditioning/prehab libraries. Anchor VO2/prehab/mobility here, query by field, don't freelance.
 8. **Hevy API** — the LIVE program of record. Folder "Fighters Body Sept 2026" (ID 3567197). This is what Alex actually trains. Lesson: PUT rejects `index` keys on exercises/sets — strip before PUT.
+9. **`nutrition_supplement_protocol_sept2026.md`** — authoritative NUTRITION + supplement source of truth (ingested 2026-09-09). Cut macros (calorie-cycled 2,600 training / 2,300 rest, 195g protein floor 170, fat floor 70g), rate-of-loss rules (~1 lb/wk, auto-adjust triggers), meal structure, travel protocol, evidence-tiered supplements, T-driver priorities, lab add-ons, lean-bulk trigger, daily prompts, Sunday-report additions. **Supersedes the old MEMORY.md macro block.** Supplement/lab calls run past his physician; ashwagandha cleared with endo first (don't muddy the T trend).
 
 ## Internet use
 - Allowed for external facts (research, published protocols, exercise science) **when the library is silent or a claim needs verification.**
