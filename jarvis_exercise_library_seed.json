@@ -1,0 +1,3912 @@
+{
+ "version": "1.0",
+ "generated": "2026-09-08",
+ "notes": "Seed exercise library for Jarvis trainer. Fields: pattern (hinge|squat|single_leg|push_h|push_v|pull_h|pull_v|carry|core|neck|grip|explosive|isolation|mobility|conditioning); gate values: null | shoulder_clearance | shoulder_clearance_partial; progression_rule ids map to trainer/engine.py.",
+ "exercises": [
+  {
+   "id": "kb_deadlift",
+   "name": "Kettlebell deadlift",
+   "pattern": "hinge",
+   "type": "strength",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary": [
+    "erectors",
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "kb_step",
+   "difficulty": 2,
+   "default_scheme": "3x8",
+   "progression_rule": "kb_load_rule",
+   "regressions": [],
+   "progressions": [
+    "kb_swing_2h",
+    "kb_suitcase_deadlift"
+   ],
+   "gate": null,
+   "cues": [
+    "bell between heels",
+    "hips back till hamstrings load",
+    "push the floor away"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_suitcase_deadlift",
+   "name": "Suitcase deadlift",
+   "pattern": "hinge",
+   "type": "strength",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary": [
+    "obliques",
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 3,
+   "default_scheme": "3x6/side",
+   "progression_rule": "kb_load_rule",
+   "regressions": [
+    "kb_deadlift"
+   ],
+   "progressions": [
+    "suitcase_carry"
+   ],
+   "gate": null,
+   "cues": [
+    "stay dead level",
+    "brace before you pull"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_swing_2h",
+   "name": "Two-hand kettlebell swing",
+   "pattern": "hinge",
+   "type": "ballistic",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary": [
+    "lats",
+    "grip",
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage",
+    "hotel_if_bell"
+   ],
+   "unilateral": false,
+   "load_type": "kb_step",
+   "difficulty": 3,
+   "default_scheme": "10x10 rest 45-60s",
+   "progression_rule": "kb_swing_rule",
+   "regressions": [
+    "kb_deadlift"
+   ],
+   "progressions": [
+    "kb_swing_1h"
+   ],
+   "gate": null,
+   "cues": [
+    "hike back above the knees",
+    "snap the hips, arms are ropes",
+    "plank at the top, exhale sharp"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_swing_1h",
+   "name": "One-hand kettlebell swing",
+   "pattern": "hinge",
+   "type": "ballistic",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary": [
+    "lats",
+    "grip",
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage",
+    "hotel_if_bell"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 4,
+   "default_scheme": "10x10 alternating hands",
+   "progression_rule": "kb_swing_rule",
+   "regressions": [
+    "kb_swing_2h"
+   ],
+   "progressions": [
+    "kb_swing_h2h",
+    "kb_snatch"
+   ],
+   "gate": null,
+   "cues": [
+    "shoulders square, no twist",
+    "pack the shoulder",
+    "same snap as two-hand"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_swing_h2h",
+   "name": "Hand-to-hand swing",
+   "pattern": "hinge",
+   "type": "ballistic",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary": [
+    "grip",
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 5,
+   "default_scheme": "10x10",
+   "progression_rule": "kb_swing_rule",
+   "regressions": [
+    "kb_swing_1h"
+   ],
+   "progressions": [
+    "kb_snatch"
+   ],
+   "gate": null,
+   "cues": [
+    "switch at the float",
+    "keep the bell close"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_snatch",
+   "name": "Kettlebell snatch",
+   "pattern": "hinge",
+   "type": "ballistic",
+   "primary": [
+    "glutes",
+    "hamstrings",
+    "shoulders"
+   ],
+   "secondary": [
+    "lats",
+    "grip",
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 7,
+   "default_scheme": "5x5/side or 15:15",
+   "progression_rule": "kb_snatch_rule",
+   "regressions": [
+    "kb_high_pull",
+    "kb_swing_1h"
+   ],
+   "progressions": [
+    "kb_snatch_1515",
+    "kb_snatch_test"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "tame the arc",
+    "punch through the handle at the top",
+    "drop in front, re-hinge"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_high_pull",
+   "name": "Kettlebell high pull",
+   "pattern": "hinge",
+   "type": "ballistic",
+   "primary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "secondary": [
+    "upper back",
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 5,
+   "default_scheme": "5x8/side",
+   "progression_rule": "kb_load_rule",
+   "regressions": [
+    "kb_swing_1h"
+   ],
+   "progressions": [
+    "kb_snatch"
+   ],
+   "gate": null,
+   "cues": [
+    "elbow high, bell close"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "trap_bar_deadlift",
+   "name": "Trap-bar deadlift",
+   "pattern": "hinge",
+   "type": "strength",
+   "primary": [
+    "glutes",
+    "hamstrings",
+    "quads"
+   ],
+   "secondary": [
+    "erectors",
+    "traps",
+    "grip"
+   ],
+   "equipment": [
+    "trap_bar"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 5,
+   "default_scheme": "3x5 @2RIR",
+   "progression_rule": "five_three_one_or_double",
+   "regressions": [
+    "rdl_db",
+    "kb_swing_2h"
+   ],
+   "progressions": [
+    "deadlift_conventional"
+   ],
+   "gate": null,
+   "cues": [
+    "chest up, lats tight",
+    "push the floor away",
+    "lock hips, don't lean back"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "deadlift_conventional",
+   "name": "Conventional deadlift",
+   "pattern": "hinge",
+   "type": "strength",
+   "primary": [
+    "glutes",
+    "hamstrings",
+    "erectors"
+   ],
+   "secondary": [
+    "lats",
+    "traps",
+    "grip"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 7,
+   "default_scheme": "3x3-5 @2RIR",
+   "progression_rule": "five_three_one_or_double",
+   "regressions": [
+    "trap_bar_deadlift"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "bar over mid-foot",
+    "shoulder blades over the bar",
+    "reset every rep above 80%"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "rdl_db",
+   "name": "Romanian deadlift (dumbbell)",
+   "pattern": "hinge",
+   "type": "strength",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "erectors",
+    "grip"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "locations": [
+    "gym",
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 4,
+   "default_scheme": "3x8-10 3s eccentric",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "kb_deadlift"
+   ],
+   "progressions": [
+    "rdl_bb"
+   ],
+   "gate": null,
+   "cues": [
+    "bar close, hips back",
+    "stop where hamstrings load"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "rdl_bb",
+   "name": "Romanian deadlift (barbell)",
+   "pattern": "hinge",
+   "type": "strength",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "erectors",
+    "grip"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 5,
+   "default_scheme": "3x8-10",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "rdl_db"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "soft knees, hips back",
+    "slow eccentric"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "hip_thrust",
+   "name": "Hip thrust",
+   "pattern": "hinge",
+   "type": "strength",
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ],
+   "equipment": [
+    "barbell",
+    "bench"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 4,
+   "default_scheme": "3x8-10",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "glute_bridge"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "ribs down, chin tucked",
+    "squeeze at the top for 1s"
+   ],
+   "kb_section": "6.2"
+  },
+  {
+   "id": "glute_bridge",
+   "name": "Glute bridge / single-leg bridge",
+   "pattern": "hinge",
+   "type": "bodyweight",
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "bodyweight_reps",
+   "difficulty": 1,
+   "default_scheme": "3x12 (or 10/side)",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [
+    "hip_thrust",
+    "single_leg_rdl"
+   ],
+   "gate": null,
+   "cues": [
+    "drive through the heel"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "single_leg_rdl",
+   "name": "Single-leg RDL",
+   "pattern": "hinge",
+   "type": "strength",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "ankle"
+   ],
+   "equipment": [
+    "dumbbells_optional"
+   ],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "dumbbell",
+   "difficulty": 4,
+   "default_scheme": "3x10/side",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "glute_bridge"
+   ],
+   "progressions": [
+    "nordic_curl"
+   ],
+   "gate": null,
+   "cues": [
+    "hips square",
+    "reach long, slow"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "nordic_curl",
+   "name": "Nordic curl",
+   "pattern": "hinge",
+   "type": "bodyweight",
+   "primary": [
+    "hamstrings"
+   ],
+   "secondary": [
+    "glutes",
+    "calves"
+   ],
+   "equipment": [
+    "anchor"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_step",
+   "difficulty": 7,
+   "default_scheme": "3x3-5 slow eccentric",
+   "progression_rule": "bw_step_rule",
+   "regressions": [
+    "single_leg_rdl",
+    "leg_curl"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "hips extended the whole way",
+    "control the descent"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "leg_curl",
+   "name": "Lying leg curl",
+   "pattern": "hinge",
+   "type": "machine",
+   "primary": [
+    "hamstrings"
+   ],
+   "secondary": [],
+   "equipment": [
+    "machine"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "machine",
+   "difficulty": 2,
+   "default_scheme": "3x10-12",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [
+    "nordic_curl"
+   ],
+   "gate": null,
+   "cues": [
+    "full squeeze at the top"
+   ],
+   "kb_section": "6.4"
+  },
+  {
+   "id": "goblet_squat",
+   "name": "Goblet squat",
+   "pattern": "squat",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "upper back"
+   ],
+   "equipment": [
+    "kettlebell",
+    "dumbbell"
+   ],
+   "locations": [
+    "garage",
+    "gym",
+    "hotel_if_bell"
+   ],
+   "unilateral": false,
+   "load_type": "kb_step",
+   "difficulty": 2,
+   "default_scheme": "3x10 2s pause",
+   "progression_rule": "kb_load_rule",
+   "regressions": [
+    "air_squat"
+   ],
+   "progressions": [
+    "kb_front_squat_double",
+    "hack_squat"
+   ],
+   "gate": null,
+   "cues": [
+    "elbows inside the knees",
+    "chest tall, push the knees out"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "air_squat",
+   "name": "Air squat / box squat",
+   "pattern": "squat",
+   "type": "bodyweight",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_reps",
+   "difficulty": 1,
+   "default_scheme": "3x20",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [
+    "goblet_squat",
+    "reverse_lunge_goblet"
+   ],
+   "gate": null,
+   "cues": [
+    "sit between the hips"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "kb_front_squat_double",
+   "name": "Double kettlebell front squat",
+   "pattern": "squat",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "upper back"
+   ],
+   "equipment": [
+    "kettlebell_pair"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "kb_step",
+   "difficulty": 6,
+   "default_scheme": "5x5",
+   "progression_rule": "kb_double_rule",
+   "regressions": [
+    "goblet_squat"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "elbows down, torso tall",
+    "breathe behind the brace"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "hack_squat",
+   "name": "Hack squat",
+   "pattern": "squat",
+   "type": "machine",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [],
+   "equipment": [
+    "hack_squat"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "machine",
+   "difficulty": 4,
+   "default_scheme": "3x6-8 @2RIR",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "leg_press"
+   ],
+   "progressions": [
+    "safety_bar_squat"
+   ],
+   "gate": null,
+   "cues": [
+    "full depth, knees track toes",
+    "drive evenly"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "leg_press",
+   "name": "Leg press",
+   "pattern": "squat",
+   "type": "machine",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [],
+   "equipment": [
+    "leg_press"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "machine",
+   "difficulty": 3,
+   "default_scheme": "3x10-12",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [
+    "hack_squat"
+   ],
+   "gate": null,
+   "cues": [
+    "don't lock out hard",
+    "lower back stays on the pad"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "safety_bar_squat",
+   "name": "Safety-bar squat",
+   "pattern": "squat",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "erectors"
+   ],
+   "equipment": [
+    "safety_bar",
+    "rack"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 6,
+   "default_scheme": "3x6-8",
+   "progression_rule": "five_three_one_or_double",
+   "regressions": [
+    "hack_squat"
+   ],
+   "progressions": [
+    "back_squat"
+   ],
+   "gate": null,
+   "cues": [
+    "brace 360",
+    "sit between the hips"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "front_squat_bb",
+   "name": "Front squat",
+   "pattern": "squat",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "upper back"
+   ],
+   "equipment": [
+    "barbell",
+    "rack"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 6,
+   "default_scheme": "3x5-6",
+   "progression_rule": "five_three_one_or_double",
+   "regressions": [
+    "safety_bar_squat",
+    "goblet_squat"
+   ],
+   "progressions": [
+    "back_squat"
+   ],
+   "gate": null,
+   "cues": [
+    "elbows up",
+    "stay tall"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "back_squat",
+   "name": "Back squat",
+   "pattern": "squat",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "erectors"
+   ],
+   "equipment": [
+    "barbell",
+    "rack"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 7,
+   "default_scheme": "5/3/1 or 3x5",
+   "progression_rule": "five_three_one_or_double",
+   "regressions": [
+    "safety_bar_squat",
+    "front_squat_bb"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "big breath, brace",
+    "knees out, hip crease below knee"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "bulgarian_split_squat",
+   "name": "Bulgarian split squat",
+   "pattern": "single_leg",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "adductors"
+   ],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "locations": [
+    "gym",
+    "garage",
+    "hotel"
+   ],
+   "unilateral": true,
+   "load_type": "dumbbell",
+   "difficulty": 4,
+   "default_scheme": "3x8-10/side",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "reverse_lunge_goblet"
+   ],
+   "progressions": [
+    "pistol_progression"
+   ],
+   "gate": null,
+   "cues": [
+    "long stance",
+    "front knee tracks the toe"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "reverse_lunge_goblet",
+   "name": "Goblet reverse lunge",
+   "pattern": "single_leg",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [
+    "kettlebell",
+    "dumbbell"
+   ],
+   "locations": [
+    "garage",
+    "gym",
+    "hotel"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 3,
+   "default_scheme": "3x8/side",
+   "progression_rule": "kb_load_rule",
+   "regressions": [
+    "air_squat"
+   ],
+   "progressions": [
+    "bulgarian_split_squat"
+   ],
+   "gate": null,
+   "cues": [
+    "step back, drop straight down"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "walking_lunge",
+   "name": "Walking lunge",
+   "pattern": "single_leg",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [
+    "dumbbells_optional"
+   ],
+   "locations": [
+    "gym",
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "dumbbell",
+   "difficulty": 3,
+   "default_scheme": "2x12-15/side",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "reverse_lunge_goblet"
+   ],
+   "progressions": [
+    "bulgarian_split_squat"
+   ],
+   "gate": null,
+   "cues": [
+    "tall torso, quiet steps"
+   ],
+   "kb_section": "6.1"
+  },
+  {
+   "id": "pistol_progression",
+   "name": "Pistol squat line (box \u2192 assisted \u2192 full)",
+   "pattern": "single_leg",
+   "type": "bodyweight",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "core",
+    "ankle"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "bodyweight_step",
+   "difficulty": 6,
+   "default_scheme": "3x5/side",
+   "progression_rule": "bw_step_rule",
+   "regressions": [
+    "bulgarian_split_squat"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "heel down, reach forward",
+    "control the bottom"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "cossack_squat",
+   "name": "Cossack squat",
+   "pattern": "single_leg",
+   "type": "mobility",
+   "primary": [
+    "adductors",
+    "glutes"
+   ],
+   "secondary": [
+    "quads"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "bodyweight_reps",
+   "difficulty": 3,
+   "default_scheme": "2x8/side",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "heel down, chest tall"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "pushup_step",
+   "name": "Push-up ladder (wall \u2192 incline \u2192 knee \u2192 standard \u2192 diamond \u2192 archer)",
+   "pattern": "push_h",
+   "type": "bodyweight",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front delts",
+    "core",
+    "serratus"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_step",
+   "difficulty": 3,
+   "default_scheme": "3x8 at current step; GtG daily",
+   "progression_rule": "gtg_rule",
+   "regressions": [],
+   "progressions": [
+    "band_pushup"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "body straight from head to heel",
+    "elbows 45\u00b0",
+    "full range, no sag"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "band_pushup",
+   "name": "Band-resisted push-up",
+   "pattern": "push_h",
+   "type": "bodyweight",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front delts",
+    "core"
+   ],
+   "equipment": [
+    "bands"
+   ],
+   "locations": [
+    "garage",
+    "hotel"
+   ],
+   "unilateral": false,
+   "load_type": "band",
+   "difficulty": 5,
+   "default_scheme": "3x8-12",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "pushup_step"
+   ],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "same form, band across the back"
+   ],
+   "kb_section": "3.8"
+  },
+  {
+   "id": "floor_press_db",
+   "name": "Floor press (dumbbell)",
+   "pattern": "push_h",
+   "type": "strength",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front delts"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "locations": [
+    "gym",
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 3,
+   "default_scheme": "3x8-10",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "pushup_step"
+   ],
+   "progressions": [
+    "floor_press_bb",
+    "db_bench_neutral"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "elbows touch the floor softly",
+    "press up and slightly in"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "floor_press_bb",
+   "name": "Floor press (barbell)",
+   "pattern": "push_h",
+   "type": "strength",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front delts"
+   ],
+   "equipment": [
+    "barbell",
+    "rack"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 4,
+   "default_scheme": "3x6-8",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "floor_press_db"
+   ],
+   "progressions": [
+    "bench_press_bb"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "pause on the floor, no bounce"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "db_bench_neutral",
+   "name": "Neutral-grip dumbbell bench",
+   "pattern": "push_h",
+   "type": "strength",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front delts"
+   ],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 4,
+   "default_scheme": "3x8-12",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "floor_press_db"
+   ],
+   "progressions": [
+    "incline_db_press",
+    "bench_press_bb"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "shoulder blades down and back",
+    "stop at the shoulder line if it pinches"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "incline_db_press",
+   "name": "Incline dumbbell press (neutral)",
+   "pattern": "push_h",
+   "type": "strength",
+   "primary": [
+    "upper chest",
+    "front delts"
+   ],
+   "secondary": [
+    "triceps"
+   ],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 4,
+   "default_scheme": "3x10-12",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "db_bench_neutral"
+   ],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "30\u00b0 bench, elbows 45\u00b0"
+   ],
+   "kb_section": "6.4"
+  },
+  {
+   "id": "bench_press_bb",
+   "name": "Barbell bench press",
+   "pattern": "push_h",
+   "type": "strength",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front delts"
+   ],
+   "equipment": [
+    "barbell",
+    "rack"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 6,
+   "default_scheme": "5/3/1 or 3x5-8",
+   "progression_rule": "five_three_one_or_double",
+   "regressions": [
+    "floor_press_bb",
+    "db_bench_neutral"
+   ],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "feet planted, upper back tight",
+    "bar to lower sternum",
+    "press back toward the rack"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "dips",
+   "name": "Dips",
+   "pattern": "push_v",
+   "type": "bodyweight",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "front delts"
+   ],
+   "equipment": [
+    "dip_station"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_step",
+   "difficulty": 6,
+   "default_scheme": "3x6-10",
+   "progression_rule": "bw_step_rule",
+   "regressions": [
+    "bench_dip",
+    "pushup_step"
+   ],
+   "progressions": [
+    "weighted_dips"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "stay above 90\u00b0 until fully cleared",
+    "lean slightly forward"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "kb_press",
+   "name": "Kettlebell military press",
+   "pattern": "push_v",
+   "type": "strength",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "secondary": [
+    "upper back",
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage",
+    "hotel_if_bell"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 5,
+   "default_scheme": "ladders 1-2-3 x3-5",
+   "progression_rule": "kb_ladder_rule",
+   "regressions": [
+    "kb_press_halfkneel",
+    "kb_bottoms_up_press"
+   ],
+   "progressions": [
+    "kb_push_press",
+    "kb_press_double"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "crush the handle, brace like a plank",
+    "corkscrew up, bicep by the ear",
+    "pull it back down with the lat"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_press_halfkneel",
+   "name": "Half-kneeling KB press",
+   "pattern": "push_v",
+   "type": "strength",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 3,
+   "default_scheme": "3x5/side",
+   "progression_rule": "kb_load_rule",
+   "regressions": [],
+   "progressions": [
+    "kb_press"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "glute of the down leg tight"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_bottoms_up_press",
+   "name": "Bottoms-up KB press",
+   "pattern": "push_v",
+   "type": "strength",
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "grip",
+    "rotator cuff",
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 4,
+   "default_scheme": "3x5/side @14kg",
+   "progression_rule": "kb_load_rule",
+   "regressions": [],
+   "progressions": [
+    "kb_press"
+   ],
+   "gate": null,
+   "cues": [
+    "crush grip, wrist straight",
+    "slow and owned"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_push_press",
+   "name": "Kettlebell push press",
+   "pattern": "push_v",
+   "type": "ballistic",
+   "primary": [
+    "shoulders",
+    "triceps",
+    "quads"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 5,
+   "default_scheme": "4x5/side",
+   "progression_rule": "kb_load_rule",
+   "regressions": [
+    "kb_press"
+   ],
+   "progressions": [
+    "kb_jerk"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "dip and drive, lock out crisp"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "kb_press_double",
+   "name": "Double KB clean & press",
+   "pattern": "push_v",
+   "type": "strength",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "secondary": [
+    "upper back",
+    "core",
+    "glutes"
+   ],
+   "equipment": [
+    "kettlebell_pair"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "kb_step",
+   "difficulty": 7,
+   "default_scheme": "5x5",
+   "progression_rule": "kb_double_rule",
+   "regressions": [
+    "kb_press"
+   ],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "clean soft, press tight"
+   ],
+   "kb_section": "2.6"
+  },
+  {
+   "id": "landmine_press",
+   "name": "Landmine press",
+   "pattern": "push_v",
+   "type": "strength",
+   "primary": [
+    "shoulders",
+    "upper chest"
+   ],
+   "secondary": [
+    "triceps",
+    "serratus",
+    "core"
+   ],
+   "equipment": [
+    "barbell",
+    "landmine"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "barbell",
+   "difficulty": 3,
+   "default_scheme": "3x8-10/side",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "kb_press_halfkneel"
+   ],
+   "progressions": [
+    "db_shoulder_press"
+   ],
+   "gate": null,
+   "cues": [
+    "reach long at the top (serratus)",
+    "ribs down"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "db_shoulder_press",
+   "name": "Seated dumbbell shoulder press",
+   "pattern": "push_v",
+   "type": "strength",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "secondary": [
+    "upper back"
+   ],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 4,
+   "default_scheme": "3x8-10",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "landmine_press"
+   ],
+   "progressions": [
+    "barbell_press"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "neutral or slightly angled grip",
+    "don't flare early"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "barbell_press",
+   "name": "Barbell overhead press",
+   "pattern": "push_v",
+   "type": "strength",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "secondary": [
+    "upper back",
+    "core"
+   ],
+   "equipment": [
+    "barbell"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 6,
+   "default_scheme": "5/3/1 or 3x5",
+   "progression_rule": "five_three_one_or_double",
+   "regressions": [
+    "db_shoulder_press",
+    "landmine_press"
+   ],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "glutes tight, ribs down",
+    "bar straight up, head through"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "pike_pushup",
+   "name": "Pike push-up",
+   "pattern": "push_v",
+   "type": "bodyweight",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "secondary": [
+    "upper back"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_step",
+   "difficulty": 4,
+   "default_scheme": "3x6-10",
+   "progression_rule": "bw_step_rule",
+   "regressions": [
+    "pushup_step"
+   ],
+   "progressions": [
+    "wall_hspu"
+   ],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "hips high, head to a triangle"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "chest_supported_row",
+   "name": "Chest-supported row",
+   "pattern": "pull_h",
+   "type": "strength",
+   "primary": [
+    "lats",
+    "upper back"
+   ],
+   "secondary": [
+    "rear delts",
+    "biceps"
+   ],
+   "equipment": [
+    "machine",
+    "bench",
+    "dumbbells"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 3,
+   "default_scheme": "3x10-12",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "inverted_row_step"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "drive elbows to the hips",
+    "pause at the top"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "db_row_1arm",
+   "name": "One-arm dumbbell row",
+   "pattern": "pull_h",
+   "type": "strength",
+   "primary": [
+    "lats",
+    "upper back"
+   ],
+   "secondary": [
+    "rear delts",
+    "biceps",
+    "grip"
+   ],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "locations": [
+    "gym",
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "dumbbell",
+   "difficulty": 3,
+   "default_scheme": "3x10-12/side",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "kb_row"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "pull to the hip",
+    "no torso twist"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "cable_row",
+   "name": "Seated cable row",
+   "pattern": "pull_h",
+   "type": "machine",
+   "primary": [
+    "lats",
+    "upper back"
+   ],
+   "secondary": [
+    "rear delts",
+    "biceps"
+   ],
+   "equipment": [
+    "cables"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "machine",
+   "difficulty": 2,
+   "default_scheme": "3x10-12",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "chest up, squeeze the blades"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "kb_row",
+   "name": "Kettlebell single-arm row",
+   "pattern": "pull_h",
+   "type": "strength",
+   "primary": [
+    "lats",
+    "upper back"
+   ],
+   "secondary": [
+    "rear delts",
+    "biceps",
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage",
+    "hotel_if_bell"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 3,
+   "default_scheme": "3x10/side",
+   "progression_rule": "kb_load_rule",
+   "regressions": [
+    "inverted_row_step"
+   ],
+   "progressions": [
+    "db_row_1arm"
+   ],
+   "gate": null,
+   "cues": [
+    "three-point stance",
+    "pull to the hip, pause"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "inverted_row_step",
+   "name": "Inverted row ladder (45\u00b0 \u2192 horizontal \u2192 feet elevated \u2192 one-arm)",
+   "pattern": "pull_h",
+   "type": "bodyweight",
+   "primary": [
+    "lats",
+    "upper back"
+   ],
+   "secondary": [
+    "rear delts",
+    "biceps",
+    "core"
+   ],
+   "equipment": [
+    "bar_or_station"
+   ],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_step",
+   "difficulty": 3,
+   "default_scheme": "3x8 at current step",
+   "progression_rule": "bw_step_rule",
+   "regressions": [
+    "band_row"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "body straight, chest to the bar"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "band_row",
+   "name": "Band row",
+   "pattern": "pull_h",
+   "type": "bodyweight",
+   "primary": [
+    "upper back",
+    "lats"
+   ],
+   "secondary": [
+    "biceps"
+   ],
+   "equipment": [
+    "bands"
+   ],
+   "locations": [
+    "hotel",
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "band",
+   "difficulty": 1,
+   "default_scheme": "3x12-15",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [
+    "inverted_row_step"
+   ],
+   "gate": null,
+   "cues": [
+    "squeeze the blades"
+   ],
+   "kb_section": "3.6"
+  },
+  {
+   "id": "pullup_step",
+   "name": "Pull-up ladder (hang \u2192 scap pull \u2192 negatives \u2192 band \u2192 full)",
+   "pattern": "pull_v",
+   "type": "bodyweight",
+   "primary": [
+    "lats",
+    "biceps"
+   ],
+   "secondary": [
+    "upper back",
+    "grip",
+    "core"
+   ],
+   "equipment": [
+    "pullup_bar"
+   ],
+   "locations": [
+    "garage",
+    "hotel_if_bar",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_step",
+   "difficulty": 5,
+   "default_scheme": "3x5-8 at current step",
+   "progression_rule": "bw_step_rule",
+   "regressions": [
+    "lat_pulldown",
+    "band_row"
+   ],
+   "progressions": [
+    "weighted_pullup"
+   ],
+   "gate": null,
+   "cues": [
+    "start from a dead hang",
+    "chest to the bar, no kip"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "chinup",
+   "name": "Chin-up",
+   "pattern": "pull_v",
+   "type": "bodyweight",
+   "primary": [
+    "lats",
+    "biceps"
+   ],
+   "secondary": [
+    "upper back",
+    "grip"
+   ],
+   "equipment": [
+    "pullup_bar"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_reps",
+   "difficulty": 4,
+   "default_scheme": "3x6-10",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [
+    "pullup_step"
+   ],
+   "progressions": [
+    "weighted_pullup"
+   ],
+   "gate": null,
+   "cues": [
+    "full hang, full chin over"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "weighted_pullup",
+   "name": "Weighted pull-up",
+   "pattern": "pull_v",
+   "type": "strength",
+   "primary": [
+    "lats",
+    "biceps"
+   ],
+   "secondary": [
+    "upper back",
+    "grip",
+    "core"
+   ],
+   "equipment": [
+    "pullup_bar",
+    "dip_belt"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "added_load",
+   "difficulty": 6,
+   "default_scheme": "4x6-8 or 5x5",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "pullup_step"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "dead hang each rep"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "lat_pulldown",
+   "name": "Lat pulldown",
+   "pattern": "pull_v",
+   "type": "machine",
+   "primary": [
+    "lats"
+   ],
+   "secondary": [
+    "biceps",
+    "upper back"
+   ],
+   "equipment": [
+    "cables"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "machine",
+   "difficulty": 2,
+   "default_scheme": "4x8-10",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [
+    "pullup_step"
+   ],
+   "gate": null,
+   "cues": [
+    "elbows down and in, lean back slightly"
+   ],
+   "kb_section": "4.2"
+  },
+  {
+   "id": "farmer_carry",
+   "name": "Farmer carry",
+   "pattern": "carry",
+   "type": "carry",
+   "primary": [
+    "grip",
+    "traps"
+   ],
+   "secondary": [
+    "core",
+    "glutes"
+   ],
+   "equipment": [
+    "kettlebell_pair",
+    "dumbbells",
+    "trap_bar"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "kb_step",
+   "difficulty": 3,
+   "default_scheme": "3x40m",
+   "progression_rule": "carry_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "tall, shoulders packed",
+    "short quick steps"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "suitcase_carry",
+   "name": "Suitcase carry",
+   "pattern": "carry",
+   "type": "carry",
+   "primary": [
+    "obliques",
+    "grip"
+   ],
+   "secondary": [
+    "glutes",
+    "traps"
+   ],
+   "equipment": [
+    "kettlebell",
+    "dumbbell"
+   ],
+   "locations": [
+    "garage",
+    "gym",
+    "hotel_if_bell"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 3,
+   "default_scheme": "3x40m/side (weak side first)",
+   "progression_rule": "carry_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "stay dead level",
+    "don't lean away"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "rack_carry",
+   "name": "Rack carry",
+   "pattern": "carry",
+   "type": "carry",
+   "primary": [
+    "core",
+    "upper back"
+   ],
+   "secondary": [
+    "shoulders",
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 4,
+   "default_scheme": "3x40m/side",
+   "progression_rule": "carry_rule",
+   "regressions": [
+    "suitcase_carry"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "ribs down, breathe behind the brace"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "overhead_carry",
+   "name": "Overhead / waiter carry",
+   "pattern": "carry",
+   "type": "carry",
+   "primary": [
+    "shoulders",
+    "core"
+   ],
+   "secondary": [
+    "grip",
+    "upper back"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 4,
+   "default_scheme": "3x30m/side @14kg",
+   "progression_rule": "carry_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "elbow locked, shoulder packed"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "turkish_getup",
+   "name": "Turkish get-up",
+   "pattern": "core",
+   "type": "strength",
+   "primary": [
+    "shoulders",
+    "core"
+   ],
+   "secondary": [
+    "glutes",
+    "hips",
+    "triceps"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage",
+    "hotel_if_bell"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 6,
+   "default_scheme": "3-5/side, 1 rep at a time",
+   "progression_rule": "kb_getup_rule",
+   "regressions": [
+    "naked_getup",
+    "half_getup"
+   ],
+   "progressions": [],
+   "gate": "shoulder_clearance_partial",
+   "cues": [
+    "eyes on the bell",
+    "wrist straight, elbow locked",
+    "slow and owned"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "naked_getup",
+   "name": "Naked get-up (no bell)",
+   "pattern": "core",
+   "type": "mobility",
+   "primary": [
+    "core",
+    "shoulders"
+   ],
+   "secondary": [
+    "hips"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel"
+   ],
+   "unilateral": true,
+   "load_type": "bodyweight_reps",
+   "difficulty": 2,
+   "default_scheme": "2/side",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [
+    "turkish_getup"
+   ],
+   "gate": null,
+   "cues": [
+    "same steps, fist closed"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "half_getup",
+   "name": "Half get-up (to the hand)",
+   "pattern": "core",
+   "type": "strength",
+   "primary": [
+    "shoulders",
+    "core"
+   ],
+   "secondary": [
+    "obliques"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 3,
+   "default_scheme": "3/side",
+   "progression_rule": "kb_load_rule",
+   "regressions": [
+    "naked_getup"
+   ],
+   "progressions": [
+    "turkish_getup"
+   ],
+   "gate": null,
+   "cues": [
+    "roll to the elbow, then the hand"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "windmill",
+   "name": "Kettlebell windmill",
+   "pattern": "core",
+   "type": "mobility",
+   "primary": [
+    "obliques",
+    "hamstrings"
+   ],
+   "secondary": [
+    "shoulders",
+    "glutes"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "kb_step",
+   "difficulty": 4,
+   "default_scheme": "2x5/side @14kg",
+   "progression_rule": "kb_load_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "push the hip out, eyes on the bell"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "pallof_press",
+   "name": "Pallof press",
+   "pattern": "core",
+   "type": "core",
+   "primary": [
+    "obliques",
+    "core"
+   ],
+   "secondary": [
+    "glutes"
+   ],
+   "equipment": [
+    "bands",
+    "cables"
+   ],
+   "locations": [
+    "garage",
+    "gym",
+    "hotel"
+   ],
+   "unilateral": true,
+   "load_type": "band",
+   "difficulty": 2,
+   "default_scheme": "3x10/side",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [
+    "landmine_rotation"
+   ],
+   "gate": null,
+   "cues": [
+    "don't let the band turn you"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "landmine_rotation",
+   "name": "Landmine rotation",
+   "pattern": "core",
+   "type": "core",
+   "primary": [
+    "obliques",
+    "core"
+   ],
+   "secondary": [
+    "shoulders"
+   ],
+   "equipment": [
+    "barbell",
+    "landmine"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 3,
+   "default_scheme": "3x8/side",
+   "progression_rule": "double_progression",
+   "regressions": [
+    "pallof_press"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "arms long, rotate from the hips"
+   ],
+   "kb_section": "6.2"
+  },
+  {
+   "id": "dead_bug",
+   "name": "Dead bug",
+   "pattern": "core",
+   "type": "core",
+   "primary": [
+    "core"
+   ],
+   "secondary": [],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "bodyweight_reps",
+   "difficulty": 1,
+   "default_scheme": "3x6/side",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [
+    "hollow_hold"
+   ],
+   "gate": null,
+   "cues": [
+    "low back pressed down, exhale fully"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "hollow_hold",
+   "name": "Hollow-body hold",
+   "pattern": "core",
+   "type": "core",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "hip flexors"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "time",
+   "difficulty": 3,
+   "default_scheme": "3x30-60s",
+   "progression_rule": "time_rule",
+   "regressions": [
+    "dead_bug"
+   ],
+   "progressions": [
+    "ab_wheel"
+   ],
+   "gate": null,
+   "cues": [
+    "low back glued down"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "ab_wheel",
+   "name": "Ab wheel (knees \u2192 standing)",
+   "pattern": "core",
+   "type": "core",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "lats",
+    "triceps"
+   ],
+   "equipment": [
+    "ab_wheel"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_step",
+   "difficulty": 5,
+   "default_scheme": "3x8-12",
+   "progression_rule": "bw_step_rule",
+   "regressions": [
+    "hollow_hold"
+   ],
+   "progressions": [
+    "dragon_flag_neg"
+   ],
+   "gate": null,
+   "cues": [
+    "posterior tilt, don't let the hips sag"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "dragon_flag_neg",
+   "name": "Dragon flag negative",
+   "pattern": "core",
+   "type": "core",
+   "primary": [
+    "core"
+   ],
+   "secondary": [
+    "lats"
+   ],
+   "equipment": [
+    "bench"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_reps",
+   "difficulty": 8,
+   "default_scheme": "3x3-5",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [
+    "ab_wheel"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "body straight, 5s down"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "hanging_leg_raise_step",
+   "name": "Hanging knee \u2192 leg raise \u2192 toes-to-bar",
+   "pattern": "core",
+   "type": "core",
+   "primary": [
+    "core",
+    "hip flexors"
+   ],
+   "secondary": [
+    "grip",
+    "lats"
+   ],
+   "equipment": [
+    "pullup_bar"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_step",
+   "difficulty": 4,
+   "default_scheme": "3x8-12",
+   "progression_rule": "bw_step_rule",
+   "regressions": [
+    "dead_bug"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "no swing, control the descent"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "side_plank",
+   "name": "Side plank",
+   "pattern": "core",
+   "type": "core",
+   "primary": [
+    "obliques"
+   ],
+   "secondary": [
+    "glutes"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "time",
+   "difficulty": 2,
+   "default_scheme": "2x45s/side",
+   "progression_rule": "time_rule",
+   "regressions": [],
+   "progressions": [
+    "suitcase_carry"
+   ],
+   "gate": null,
+   "cues": [
+    "hips high, stacked"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "neck_isometrics",
+   "name": "Neck isometrics (4-way)",
+   "pattern": "neck",
+   "type": "core",
+   "primary": [
+    "neck"
+   ],
+   "secondary": [],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "time",
+   "difficulty": 1,
+   "default_scheme": "3x20s each direction, daily",
+   "progression_rule": "time_rule",
+   "regressions": [],
+   "progressions": [
+    "neck_harness"
+   ],
+   "gate": null,
+   "cues": [
+    "push against the hand, don't move"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "dead_hang",
+   "name": "Dead hang",
+   "pattern": "grip",
+   "type": "time",
+   "primary": [
+    "grip",
+    "forearms"
+   ],
+   "secondary": [
+    "lats",
+    "shoulders"
+   ],
+   "equipment": [
+    "pullup_bar"
+   ],
+   "locations": [
+    "garage",
+    "gym",
+    "hotel_if_bar"
+   ],
+   "unilateral": false,
+   "load_type": "time",
+   "difficulty": 2,
+   "default_scheme": "3 x max (build to 90-120s cumulative)",
+   "progression_rule": "time_rule",
+   "regressions": [],
+   "progressions": [
+    "single_arm_hang"
+   ],
+   "gate": null,
+   "cues": [
+    "shoulders packed or relaxed \u2014 alternate"
+   ],
+   "kb_section": "3.2"
+  },
+  {
+   "id": "slam_ball_rot_throw",
+   "name": "Slam-ball rotational throw",
+   "pattern": "explosive",
+   "type": "ballistic",
+   "primary": [
+    "obliques",
+    "glutes"
+   ],
+   "secondary": [
+    "shoulders",
+    "core"
+   ],
+   "equipment": [
+    "slam_ball",
+    "wall"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "ball",
+   "difficulty": 3,
+   "default_scheme": "5x5/side, full rest",
+   "progression_rule": "power_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "load the back hip, throw with the hips",
+    "brake with the front side"
+   ],
+   "kb_section": "6.2"
+  },
+  {
+   "id": "slam_ball_overhead_slam",
+   "name": "Overhead slam",
+   "pattern": "explosive",
+   "type": "ballistic",
+   "primary": [
+    "lats",
+    "core"
+   ],
+   "secondary": [
+    "shoulders",
+    "glutes"
+   ],
+   "equipment": [
+    "slam_ball"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "ball",
+   "difficulty": 2,
+   "default_scheme": "3x5",
+   "progression_rule": "power_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": "shoulder_clearance_partial",
+   "cues": [
+    "reach tall, slam through the floor"
+   ],
+   "kb_section": "4.7"
+  },
+  {
+   "id": "med_ball_chest_pass",
+   "name": "Med-ball chest pass",
+   "pattern": "explosive",
+   "type": "ballistic",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "core"
+   ],
+   "equipment": [
+    "slam_ball",
+    "wall"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "ball",
+   "difficulty": 2,
+   "default_scheme": "3x5",
+   "progression_rule": "power_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "punch the ball away"
+   ],
+   "kb_section": "4.7"
+  },
+  {
+   "id": "box_jump",
+   "name": "Box jump (step down)",
+   "pattern": "explosive",
+   "type": "ballistic",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "calves",
+    "core"
+   ],
+   "equipment": [
+    "box"
+   ],
+   "locations": [
+    "gym",
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "bodyweight_reps",
+   "difficulty": 3,
+   "default_scheme": "4x3-5",
+   "progression_rule": "power_rule",
+   "regressions": [],
+   "progressions": [
+    "trap_bar_jump"
+   ],
+   "gate": null,
+   "cues": [
+    "land quiet, step down"
+   ],
+   "kb_section": "4.7"
+  },
+  {
+   "id": "trap_bar_jump",
+   "name": "Trap-bar jump squat",
+   "pattern": "explosive",
+   "type": "ballistic",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "calves",
+    "core"
+   ],
+   "equipment": [
+    "trap_bar"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "barbell",
+   "difficulty": 5,
+   "default_scheme": "4x3 light",
+   "progression_rule": "power_rule",
+   "regressions": [
+    "box_jump"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "light load, max intent"
+   ],
+   "kb_section": "4.7"
+  },
+  {
+   "id": "broad_jump",
+   "name": "Broad jump / lateral bound",
+   "pattern": "explosive",
+   "type": "ballistic",
+   "primary": [
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "calves"
+   ],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "bodyweight_reps",
+   "difficulty": 3,
+   "default_scheme": "3x5",
+   "progression_rule": "power_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "stick the landing"
+   ],
+   "kb_section": "4.7"
+  },
+  {
+   "id": "lateral_raise",
+   "name": "Dumbbell lateral raise",
+   "pattern": "isolation",
+   "type": "strength",
+   "primary": [
+    "side delts"
+   ],
+   "secondary": [],
+   "equipment": [
+    "dumbbells"
+   ],
+   "locations": [
+    "gym",
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 1,
+   "default_scheme": "3x12-15",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "lead with the elbows"
+   ],
+   "kb_section": "6.4"
+  },
+  {
+   "id": "face_pull",
+   "name": "Face pull",
+   "pattern": "isolation",
+   "type": "strength",
+   "primary": [
+    "rear delts",
+    "rotator cuff"
+   ],
+   "secondary": [
+    "upper back"
+   ],
+   "equipment": [
+    "cables",
+    "bands"
+   ],
+   "locations": [
+    "gym",
+    "garage",
+    "hotel"
+   ],
+   "unilateral": false,
+   "load_type": "band",
+   "difficulty": 1,
+   "default_scheme": "2-3x15",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "pull to the eyes, thumbs back"
+   ],
+   "kb_section": "6.8"
+  },
+  {
+   "id": "band_pull_apart",
+   "name": "Band pull-apart",
+   "pattern": "isolation",
+   "type": "bodyweight",
+   "primary": [
+    "rear delts",
+    "upper back"
+   ],
+   "secondary": [],
+   "equipment": [
+    "bands"
+   ],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "band",
+   "difficulty": 1,
+   "default_scheme": "20 daily",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "straight arms, squeeze"
+   ],
+   "kb_section": "3.8"
+  },
+  {
+   "id": "band_er_ir",
+   "name": "Band external / internal rotation",
+   "pattern": "isolation",
+   "type": "bodyweight",
+   "primary": [
+    "rotator cuff"
+   ],
+   "secondary": [],
+   "equipment": [
+    "bands"
+   ],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "band",
+   "difficulty": 1,
+   "default_scheme": "15/side each, daily",
+   "progression_rule": "bw_reps_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "elbow pinned to the side"
+   ],
+   "kb_section": "3.8"
+  },
+  {
+   "id": "hammer_curl",
+   "name": "Hammer curl",
+   "pattern": "isolation",
+   "type": "strength",
+   "primary": [
+    "biceps",
+    "forearms"
+   ],
+   "secondary": [
+    "brachialis"
+   ],
+   "equipment": [
+    "dumbbells"
+   ],
+   "locations": [
+    "gym",
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "dumbbell",
+   "difficulty": 1,
+   "default_scheme": "2-3x10-12 (right first)",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "no swing"
+   ],
+   "kb_section": "6.4"
+  },
+  {
+   "id": "incline_db_curl",
+   "name": "Incline dumbbell curl",
+   "pattern": "isolation",
+   "type": "strength",
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [],
+   "equipment": [
+    "dumbbells",
+    "bench"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 1,
+   "default_scheme": "2-3x12",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "full stretch at the bottom"
+   ],
+   "kb_section": "6.4"
+  },
+  {
+   "id": "triceps_pushdown",
+   "name": "Triceps pushdown",
+   "pattern": "isolation",
+   "type": "machine",
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [],
+   "equipment": [
+    "cables"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "machine",
+   "difficulty": 1,
+   "default_scheme": "3x12",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "elbows pinned"
+   ],
+   "kb_section": "6.4"
+  },
+  {
+   "id": "overhead_triceps_ext",
+   "name": "Overhead triceps extension",
+   "pattern": "isolation",
+   "type": "strength",
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [],
+   "equipment": [
+    "dumbbells",
+    "cables"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 2,
+   "default_scheme": "2x12",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": "shoulder_clearance_partial",
+   "cues": [
+    "full stretch, elbows in"
+   ],
+   "kb_section": "6.4"
+  },
+  {
+   "id": "standing_calf_raise",
+   "name": "Standing calf raise",
+   "pattern": "isolation",
+   "type": "machine",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [],
+   "equipment": [
+    "machine",
+    "step"
+   ],
+   "locations": [
+    "gym",
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "machine",
+   "difficulty": 1,
+   "default_scheme": "3x12-15, 2s pause bottom",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "full stretch, full squeeze"
+   ],
+   "kb_section": "6.4"
+  },
+  {
+   "id": "wrist_roller",
+   "name": "Wrist roller",
+   "pattern": "grip",
+   "type": "strength",
+   "primary": [
+    "forearms",
+    "grip"
+   ],
+   "secondary": [],
+   "equipment": [
+    "wrist_roller"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "dumbbell",
+   "difficulty": 1,
+   "default_scheme": "3 up-downs",
+   "progression_rule": "double_progression",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "arms straight"
+   ],
+   "kb_section": "6.7"
+  },
+  {
+   "id": "halo",
+   "name": "Kettlebell halo",
+   "pattern": "mobility",
+   "type": "mobility",
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "upper back"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage",
+    "hotel_if_bell"
+   ],
+   "unilateral": false,
+   "load_type": "kb_step",
+   "difficulty": 1,
+   "default_scheme": "5/direction @14kg",
+   "progression_rule": "none",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "elbows tight, slow circles"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "goblet_pry",
+   "name": "Prying goblet squat",
+   "pattern": "mobility",
+   "type": "mobility",
+   "primary": [
+    "hips",
+    "adductors"
+   ],
+   "secondary": [
+    "ankles"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "kb_step",
+   "difficulty": 1,
+   "default_scheme": "5 with 3s holds",
+   "progression_rule": "none",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "push knees out with the elbows"
+   ],
+   "kb_section": "2.4"
+  },
+  {
+   "id": "hip_9090",
+   "name": "Hip 90/90 switches",
+   "pattern": "mobility",
+   "type": "mobility",
+   "primary": [
+    "hips"
+   ],
+   "secondary": [],
+   "equipment": [],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": true,
+   "load_type": "bodyweight_reps",
+   "difficulty": 1,
+   "default_scheme": "10 switches",
+   "progression_rule": "none",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "tall spine"
+   ],
+   "kb_section": "3.9"
+  },
+  {
+   "id": "bike_zone2",
+   "name": "Bike / air bike Zone 2",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic"
+   ],
+   "secondary": [],
+   "equipment": [
+    "bike"
+   ],
+   "locations": [
+    "gym",
+    "garage_if_bike",
+    "hotel_if_bike"
+   ],
+   "unilateral": false,
+   "load_type": "time",
+   "difficulty": 2,
+   "default_scheme": "30-60 min @Z2",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [
+    "bike_4x4"
+   ],
+   "gate": null,
+   "cues": [
+    "hold the zone, nasal breathe"
+   ],
+   "kb_section": "5.4"
+  },
+  {
+   "id": "incline_walk",
+   "name": "Incline treadmill walk",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic"
+   ],
+   "secondary": [
+    "calves",
+    "glutes"
+   ],
+   "equipment": [
+    "treadmill"
+   ],
+   "locations": [
+    "gym",
+    "hotel_if_treadmill"
+   ],
+   "unilateral": false,
+   "load_type": "time",
+   "difficulty": 2,
+   "default_scheme": "30-60 min @Z2, 10-15% @3-3.5mph",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "no hands on the rails"
+   ],
+   "kb_section": "5.4"
+  },
+  {
+   "id": "ruck",
+   "name": "Ruck / brisk walk",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic"
+   ],
+   "secondary": [
+    "legs",
+    "core"
+   ],
+   "equipment": [
+    "backpack_20-30lb"
+   ],
+   "locations": [
+    "anywhere"
+   ],
+   "unilateral": false,
+   "load_type": "time",
+   "difficulty": 2,
+   "default_scheme": "45-90 min @Z2",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "brisk pace, chest up"
+   ],
+   "kb_section": "5.4"
+  },
+  {
+   "id": "bike_4x4",
+   "name": "Norwegian 4x4 intervals",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "vo2max"
+   ],
+   "secondary": [],
+   "equipment": [
+    "bike",
+    "treadmill",
+    "rower"
+   ],
+   "locations": [
+    "gym",
+    "garage_if_bike",
+    "hotel_if_bike"
+   ],
+   "unilateral": false,
+   "load_type": "interval",
+   "difficulty": 6,
+   "default_scheme": "4 x (4 min @90-95% HRmax / 3 min easy)",
+   "progression_rule": "conditioning_rule",
+   "regressions": [
+    "bike_intervals_3x3"
+   ],
+   "progressions": [
+    "billat_3030"
+   ],
+   "gate": null,
+   "cues": [
+    "reach target HR by minute 2"
+   ],
+   "kb_section": "5.5"
+  },
+  {
+   "id": "bike_intervals_3x3",
+   "name": "3x3 intervals (intro)",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "vo2max"
+   ],
+   "secondary": [],
+   "equipment": [
+    "bike",
+    "treadmill"
+   ],
+   "locations": [
+    "gym",
+    "garage_if_bike"
+   ],
+   "unilateral": false,
+   "load_type": "interval",
+   "difficulty": 5,
+   "default_scheme": "3 x (3 min hard / 3 easy)",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [
+    "bike_4x4"
+   ],
+   "gate": null,
+   "cues": [
+    "hard but repeatable"
+   ],
+   "kb_section": "5.9"
+  },
+  {
+   "id": "billat_3030",
+   "name": "Billat 30/30",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "vo2max"
+   ],
+   "secondary": [],
+   "equipment": [
+    "bike",
+    "rower"
+   ],
+   "locations": [
+    "gym",
+    "garage_if_bike"
+   ],
+   "unilateral": false,
+   "load_type": "interval",
+   "difficulty": 6,
+   "default_scheme": "12-20 x (30s @vVO2 / 30s @50%)",
+   "progression_rule": "conditioning_rule",
+   "regressions": [
+    "bike_4x4"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "same power every rep"
+   ],
+   "kb_section": "5.5"
+  },
+  {
+   "id": "air_bike_8x20",
+   "name": "Air bike 8 x 20/100",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "alactic power"
+   ],
+   "secondary": [],
+   "equipment": [
+    "air_bike"
+   ],
+   "locations": [
+    "garage_if_bike"
+   ],
+   "unilateral": false,
+   "load_type": "interval",
+   "difficulty": 5,
+   "default_scheme": "8 x (20s max / 100s easy)",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "max from the first second"
+   ],
+   "kb_section": "5.5"
+  },
+  {
+   "id": "row_4x500",
+   "name": "Row 4 x 500m",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "vo2max"
+   ],
+   "secondary": [
+    "back",
+    "legs"
+   ],
+   "equipment": [
+    "rower"
+   ],
+   "locations": [
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "interval",
+   "difficulty": 5,
+   "default_scheme": "4 x 500m / 2 min rest",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "legs-body-arms"
+   ],
+   "kb_section": "5.5"
+  },
+  {
+   "id": "kb_snatch_1515",
+   "name": "Viking Warrior 15:15 snatches",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "vo2max"
+   ],
+   "secondary": [
+    "shoulders",
+    "grip",
+    "hips"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "interval",
+   "difficulty": 6,
+   "default_scheme": "15s (7-8 reps) / 15s, 20-80 sets @14kg",
+   "progression_rule": "conditioning_rule",
+   "regressions": [
+    "kb_swing_intervals"
+   ],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "7-8 crisp reps per 15s, alternate hands"
+   ],
+   "kb_section": "2.6"
+  },
+  {
+   "id": "kb_swing_intervals",
+   "name": "Swing intervals (EMOM 20 x 10, or 15:15 x 40)",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic",
+    "glutes"
+   ],
+   "secondary": [
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "interval",
+   "difficulty": 4,
+   "default_scheme": "EMOM 20 x 10 swings",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [
+    "kb_snatch_1515"
+   ],
+   "gate": null,
+   "cues": [
+    "every set is a power set"
+   ],
+   "kb_section": "2.6"
+  },
+  {
+   "id": "kb_aa_repeats",
+   "name": "A+A snatch / heavy swing repeats",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic",
+    "alactic power"
+   ],
+   "secondary": [
+    "hips",
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "interval",
+   "difficulty": 5,
+   "default_scheme": "5 snatches or 8 heavy swings every ~60s x 20-40",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "talk-test between sets, explosive reps"
+   ],
+   "kb_section": "2.6"
+  },
+  {
+   "id": "jump_rope",
+   "name": "Jump rope",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic",
+    "calves"
+   ],
+   "secondary": [
+    "ankles",
+    "shoulders"
+   ],
+   "equipment": [
+    "rope"
+   ],
+   "locations": [
+    "garage",
+    "hotel",
+    "gym"
+   ],
+   "unilateral": false,
+   "load_type": "time",
+   "difficulty": 2,
+   "default_scheme": "10 x 1 min / 30s",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "light on the feet, low bounce"
+   ],
+   "kb_section": "5.7"
+  },
+  {
+   "id": "agility_ladder",
+   "name": "Agility ladder + cones",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "footwork"
+   ],
+   "secondary": [
+    "calves",
+    "hips"
+   ],
+   "equipment": [
+    "ladder",
+    "cones"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "time",
+   "difficulty": 2,
+   "default_scheme": "10-15 min patterns",
+   "progression_rule": "none",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "quick feet, quiet feet"
+   ],
+   "kb_section": "5.7"
+  },
+  {
+   "id": "bag_rounds_technical",
+   "name": "Bag rounds \u2014 technical (Z2)",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic",
+    "skill"
+   ],
+   "secondary": [
+    "shoulders",
+    "hips"
+   ],
+   "equipment": [
+    "heavy_bag"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "rounds",
+   "difficulty": 3,
+   "default_scheme": "6-10 x 3 min / 45s, HR \u2264 140",
+   "progression_rule": "conditioning_rule",
+   "regressions": [],
+   "progressions": [
+    "bag_rounds_tempo"
+   ],
+   "gate": null,
+   "cues": [
+    "pivot, hip-to-shoulder drive, clean mechanics"
+   ],
+   "kb_section": "7.11"
+  },
+  {
+   "id": "bag_rounds_tempo",
+   "name": "Bag rounds \u2014 tempo (Z3)",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic",
+    "skill"
+   ],
+   "secondary": [
+    "shoulders",
+    "hips"
+   ],
+   "equipment": [
+    "heavy_bag"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "rounds",
+   "difficulty": 4,
+   "default_scheme": "5 x 3 min / 1 min at 60-70% power",
+   "progression_rule": "conditioning_rule",
+   "regressions": [
+    "bag_rounds_technical"
+   ],
+   "progressions": [
+    "bag_rounds_conditioning"
+   ],
+   "gate": null,
+   "cues": [
+    "constant movement, controlled breathing"
+   ],
+   "kb_section": "7.11"
+  },
+  {
+   "id": "bag_rounds_power",
+   "name": "Bag rounds \u2014 power (alactic)",
+   "pattern": "conditioning",
+   "type": "ballistic",
+   "primary": [
+    "alactic power",
+    "hips"
+   ],
+   "secondary": [
+    "shoulders",
+    "core"
+   ],
+   "equipment": [
+    "heavy_bag"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "rounds",
+   "difficulty": 5,
+   "default_scheme": "10 x (10s max intent / 50s)",
+   "progression_rule": "power_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "every shot full hip snap; stop when speed drops"
+   ],
+   "kb_section": "7.11"
+  },
+  {
+   "id": "bag_rounds_conditioning",
+   "name": "Bag rounds \u2014 conditioning (Z4-5)",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "vo2max",
+    "skill"
+   ],
+   "secondary": [
+    "shoulders",
+    "hips"
+   ],
+   "equipment": [
+    "heavy_bag"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "rounds",
+   "difficulty": 6,
+   "default_scheme": "5 x 3 min fight pace / 1 min",
+   "progression_rule": "conditioning_rule",
+   "regressions": [
+    "bag_rounds_tempo"
+   ],
+   "progressions": [],
+   "gate": null,
+   "cues": [
+    "technique holds or it's junk"
+   ],
+   "kb_section": "7.11"
+  },
+  {
+   "id": "humane_burpee",
+   "name": "Humane Burpee (swings / goblet squats / push-ups 15-5-5 \u2192 15-1-1)",
+   "pattern": "conditioning",
+   "type": "conditioning",
+   "primary": [
+    "aerobic",
+    "glutes",
+    "quads"
+   ],
+   "secondary": [
+    "chest",
+    "core"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "rounds",
+   "difficulty": 4,
+   "default_scheme": "one descending ladder",
+   "progression_rule": "density_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": "shoulder_clearance_partial",
+   "cues": [
+    "push-ups at the current step"
+   ],
+   "kb_section": "2.6"
+  },
+  {
+   "id": "garage_chain",
+   "name": "Garage Chain (5 swings \u2192 clean \u2192 press \u2192 front squat \u2192 5 swings)",
+   "pattern": "conditioning",
+   "type": "strength",
+   "primary": [
+    "glutes",
+    "shoulders",
+    "quads"
+   ],
+   "secondary": [
+    "core",
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": true,
+   "load_type": "rounds",
+   "difficulty": 5,
+   "default_scheme": "5-6 rounds/side, 60-90s rest",
+   "progression_rule": "density_rule",
+   "regressions": [],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "own each rep, rest as needed"
+   ],
+   "kb_section": "2.6"
+  },
+  {
+   "id": "abc_complex",
+   "name": "Armor Building Complex (2 cleans, 1 press, 3 front squats, double bells)",
+   "pattern": "conditioning",
+   "type": "strength",
+   "primary": [
+    "quads",
+    "shoulders",
+    "upper back"
+   ],
+   "secondary": [
+    "glutes",
+    "core",
+    "grip"
+   ],
+   "equipment": [
+    "kettlebell_pair"
+   ],
+   "locations": [
+    "garage"
+   ],
+   "unilateral": false,
+   "load_type": "rounds",
+   "difficulty": 7,
+   "default_scheme": "1 complex every 90-120s for 20-30 min",
+   "progression_rule": "density_rule",
+   "regressions": [
+    "garage_chain"
+   ],
+   "progressions": [],
+   "gate": "shoulder_clearance",
+   "cues": [
+    "clean soft, squat tall"
+   ],
+   "kb_section": "2.6"
+  }
+ ]
+}

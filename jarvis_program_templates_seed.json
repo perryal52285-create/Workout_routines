@@ -1,0 +1,877 @@
+{
+ "version": "1.0",
+ "generated": "2026-09-08",
+ "programs": [
+  {
+   "id": "A_cut_2026",
+   "name": "Program A \u2014 Cut Phase (Sept\u2013Nov 2026)",
+   "kb_section": "7.2",
+   "phase": "cut",
+   "weeks": 12,
+   "deload_weeks": [
+    6,
+    12
+   ],
+   "test_week": 12,
+   "set_budget": "cut",
+   "daily_nonnegotiables": [
+    "gtg_pushups",
+    "band_shoulder_5min",
+    "neck_isometrics",
+    "steps_8k",
+    "protein_200g"
+   ],
+   "days": [
+    {
+     "key": "A1",
+     "weekday": "Mon",
+     "location": "gym",
+     "time_budget_min": 60,
+     "emphasis": "squat_heavier",
+     "warmup": "gym_ramp",
+     "blocks": [
+      {
+       "exercise": "hack_squat",
+       "sets": 3,
+       "reps": "6-8",
+       "rir": 2,
+       "note": "top set may go to 1 RIR on green",
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "floor_press_db",
+       "sets": 3,
+       "reps": "8-10",
+       "rir": 2,
+       "note": "\u2192 floor_press_bb when gate opens",
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "chest_supported_row",
+       "sets": 3,
+       "reps": "10-12",
+       "rir": 2,
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "rdl_db",
+       "sets": 3,
+       "reps": "8-10",
+       "rir": 2,
+       "note": "3-second eccentric",
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "leg_press",
+       "sets": 2,
+       "reps": "12-15",
+       "rir": 1,
+       "note": "or walking_lunge",
+       "load_rule": "double_progression"
+      },
+      {
+       "superset": [
+        {
+         "exercise": "face_pull",
+         "sets": 2,
+         "reps": "15",
+         "rir": 1
+        },
+        {
+         "exercise": "hammer_curl",
+         "sets": 2,
+         "reps": "10-12",
+         "rir": 1,
+         "note": "right arm first"
+        }
+       ]
+      },
+      {
+       "finisher": {
+        "exercise": "farmer_carry",
+        "sets": 3,
+        "reps": "40m",
+        "rir": 2,
+        "note": "heavy; target 2x90-100 lb",
+        "load_rule": "carry_rule"
+       }
+      }
+     ]
+    },
+    {
+     "key": "T",
+     "weekday": "Tue",
+     "location": "garage",
+     "time_budget_min": 50,
+     "emphasis": "kb_strength_zone2",
+     "warmup": "garage_kb",
+     "blocks": [
+      {
+       "exercise": "kb_swing_1h",
+       "sets": 10,
+       "reps": "10",
+       "rir": 3,
+       "note": "alternate hands each set; S&S structure",
+       "load_rule": "kb_swing_rule"
+      },
+      {
+       "exercise": "goblet_squat",
+       "sets": 3,
+       "reps": "10",
+       "rir": 2,
+       "note": "2-s pause",
+       "load_rule": "kb_load_rule"
+      },
+      {
+       "exercise": "kb_row",
+       "sets": 3,
+       "reps": "10",
+       "rir": 2,
+       "per_side": true,
+       "load_rule": "kb_load_rule"
+      },
+      {
+       "exercise": "turkish_getup",
+       "sets": 3,
+       "reps": "1",
+       "rir": 3,
+       "per_side": true,
+       "note": "14 kg; 24 kg when the gate opens",
+       "load_rule": "kb_getup_rule"
+      }
+     ],
+     "conditioning": {
+      "exercise": "bike_zone2",
+      "duration_min": 30,
+      "zone": "Z2",
+      "alt": "incline_walk"
+     }
+    },
+    {
+     "key": "A2",
+     "weekday": "Wed",
+     "location": "gym",
+     "time_budget_min": 60,
+     "emphasis": "upper",
+     "warmup": "gym_ramp",
+     "blocks": [
+      {
+       "exercise": "weighted_pullup",
+       "sets": 4,
+       "reps": "6-8",
+       "rir": 2,
+       "note": "or lat_pulldown",
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "landmine_press",
+       "sets": 3,
+       "reps": "8-10",
+       "rir": 2,
+       "per_side": true,
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "leg_press",
+       "sets": 3,
+       "reps": "10-12",
+       "rir": 2,
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "incline_db_press",
+       "sets": 3,
+       "reps": "10-12",
+       "rir": 2,
+       "note": "GATED: skip or floor_press_db on yellow",
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "cable_row",
+       "sets": 3,
+       "reps": "10-12",
+       "rir": 1,
+       "load_rule": "double_progression"
+      },
+      {
+       "superset": [
+        {
+         "exercise": "lateral_raise",
+         "sets": 3,
+         "reps": "12-15",
+         "rir": 1
+        },
+        {
+         "exercise": "triceps_pushdown",
+         "sets": 3,
+         "reps": "12",
+         "rir": 1
+        }
+       ]
+      },
+      {
+       "core": [
+        {
+         "exercise": "pallof_press",
+         "sets": 3,
+         "reps": "10",
+         "rir": 2,
+         "per_side": true
+        },
+        {
+         "exercise": "hanging_leg_raise_step",
+         "sets": 3,
+         "reps": "8-12",
+         "rir": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "TH",
+     "weekday": "Thu",
+     "location": "garage",
+     "time_budget_min": 45,
+     "emphasis": "conditioning",
+     "warmup": "garage_kb",
+     "alternating": [
+      {
+       "weeks": "odd",
+       "name": "VO2",
+       "conditioning": {
+        "exercise": "bike_4x4",
+        "intro_weeks_1_2": "bike_intervals_3x3",
+        "garage_alt": "kb_snatch_1515 20-30 sets @14kg"
+       },
+       "skill": "shadowboxing 6 min technical"
+      },
+      {
+       "weeks": "even",
+       "name": "KB chain + technical bag",
+       "blocks": [
+        {
+         "exercise": "garage_chain",
+         "sets": 5,
+         "reps": "1 chain",
+         "rir": 2,
+         "per_side": true,
+         "note": "per side",
+         "load_rule": "density_rule"
+        }
+       ],
+       "conditioning": {
+        "exercise": "bag_rounds_technical",
+        "rounds": 6,
+        "round_min": 3,
+        "rest_s": 45,
+        "hr_cap": 140
+       }
+      }
+     ]
+    },
+    {
+     "key": "A3",
+     "weekday": "Fri",
+     "location": "gym",
+     "time_budget_min": 60,
+     "emphasis": "hinge_power",
+     "warmup": "gym_ramp",
+     "blocks": [
+      {
+       "exercise": "trap_bar_deadlift",
+       "sets": 3,
+       "reps": "5",
+       "rir": 2,
+       "note": "every other week last set is a heavy top set @1 RIR (e1RM update)",
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "bulgarian_split_squat",
+       "sets": 3,
+       "reps": "8-10",
+       "rir": 2,
+       "per_side": true,
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "db_shoulder_press",
+       "sets": 3,
+       "reps": "8-10",
+       "rir": 2,
+       "note": "GATED",
+       "load_rule": "double_progression"
+      },
+      {
+       "exercise": "db_row_1arm",
+       "sets": 3,
+       "reps": "10-12",
+       "rir": 1,
+       "per_side": true,
+       "load_rule": "double_progression"
+      },
+      {
+       "superset": [
+        {
+         "exercise": "leg_curl",
+         "sets": 3,
+         "reps": "10-12",
+         "rir": 1
+        },
+        {
+         "exercise": "standing_calf_raise",
+         "sets": 3,
+         "reps": "12-15",
+         "rir": 1
+        }
+       ]
+      },
+      {
+       "superset": [
+        {
+         "exercise": "incline_db_curl",
+         "sets": 2,
+         "reps": "12",
+         "rir": 1
+        },
+        {
+         "exercise": "overhead_triceps_ext",
+         "sets": 2,
+         "reps": "12",
+         "rir": 1
+        }
+       ]
+      },
+      {
+       "finisher": [
+        {
+         "exercise": "slam_ball_rot_throw",
+         "sets": 5,
+         "reps": "5",
+         "rir": 4,
+         "per_side": true,
+         "note": "full rest",
+         "load_rule": "power_rule"
+        },
+        {
+         "exercise": "slam_ball_overhead_slam",
+         "sets": 3,
+         "reps": "5",
+         "rir": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "SA",
+     "weekday": "Sat",
+     "location": "anywhere",
+     "time_budget_min": 60,
+     "emphasis": "base",
+     "optional": true,
+     "conditioning": {
+      "options": [
+       {
+        "exercise": "ruck",
+        "duration_min": "45-60",
+        "zone": "Z2"
+       },
+       {
+        "exercise": "bag_rounds_technical",
+        "rounds": 8,
+        "round_min": 3
+       }
+      ]
+     }
+    },
+    {
+     "key": "SU",
+     "weekday": "Sun",
+     "location": "home",
+     "time_budget_min": 30,
+     "emphasis": "recovery",
+     "session": "daily_10_mobility x2 + 20 min walk; log sleep debt; plan readiness"
+    }
+   ],
+   "deload_prescription": {
+    "sets_multiplier": 0.6,
+    "load_multiplier": 0.8,
+    "min_rir": 3,
+    "swings_max": 100,
+    "cardio": "Z2 only",
+    "bag": "technical only",
+    "vo2": false
+   },
+   "expected_weekly_sets": {
+    "quads": 11,
+    "hinge": 9,
+    "chest": 8,
+    "back": 13,
+    "delts": 9,
+    "biceps": 7,
+    "triceps": 7,
+    "calves": 5,
+    "core": 7,
+    "explosive": 10
+   }
+  },
+  {
+   "id": "D_travel",
+   "name": "Program D \u2014 Travel week (auto-applied)",
+   "kb_section": "7.5",
+   "trigger": "travel_mode_on OR calendar shows branch travel >= 3 days",
+   "nutrition_mode": "road_defaults_maintenance",
+   "days": [
+    {
+     "key": "travel_day",
+     "session": "filler_10min",
+     "extras": [
+      "gtg_pushups",
+      "steps_8k"
+     ]
+    },
+    {
+     "key": "d2",
+     "session": "hotel_strength_30",
+     "blocks": [
+      {
+       "exercise": "pullup_step",
+       "sets": 4,
+       "reps": "5-8",
+       "rir": 2,
+       "note": "or band_row",
+       "load_rule": "bw_step_rule"
+      },
+      {
+       "exercise": "pushup_step",
+       "sets": 4,
+       "reps": "6-10",
+       "rir": 2,
+       "load_rule": "gtg_rule"
+      },
+      {
+       "exercise": "bulgarian_split_squat",
+       "sets": 3,
+       "reps": "10",
+       "rir": 2,
+       "per_side": true,
+       "note": "off the bed"
+      },
+      {
+       "exercise": "single_leg_rdl",
+       "sets": 3,
+       "reps": "10",
+       "rir": 2,
+       "per_side": true
+      },
+      {
+       "superset": [
+        {
+         "exercise": "pallof_press",
+         "sets": 3,
+         "reps": "10",
+         "rir": 2,
+         "per_side": true
+        },
+        {
+         "exercise": "side_plank",
+         "sets": 2,
+         "reps": "45s",
+         "rir": 1,
+         "per_side": true
+        }
+       ]
+      },
+      {
+       "finisher": "5 min 20s jump-in-place / 40s rest"
+      }
+     ],
+     "extras": [
+      "band_shoulder_5min",
+      "neck_isometrics"
+     ]
+    },
+    {
+     "key": "d3",
+     "session": "zone2_35",
+     "conditioning": {
+      "exercise": "bike_zone2",
+      "duration_min": 35,
+      "alt": "ruck"
+     },
+     "extras": [
+      "gtg_pushups"
+     ]
+    },
+    {
+     "key": "d4",
+     "session": "hotel_emom_20",
+     "emom": [
+      "pushup_step 60% max",
+      "inverted_row_step or band_row x12",
+      "reverse_lunge x8/side",
+      "hollow_hold 30s + dead_bug x10"
+     ],
+     "rounds": 5
+    },
+    {
+     "key": "d5",
+     "session": "zone2_or_intervals",
+     "conditioning": {
+      "options": [
+       {
+        "exercise": "bike_zone2",
+        "duration_min": 30
+       },
+       {
+        "exercise": "bike_intervals_3x3",
+        "scheme": "10 x 30s hard / 90s easy"
+       }
+      ]
+     }
+    },
+    {
+     "key": "home",
+     "rule": "resume active program at its next scheduled day; no make-up sessions"
+    }
+   ]
+  },
+  {
+   "id": "C1_simple_sinister",
+   "name": "Program C1 \u2014 Simple & Sinister track",
+   "kb_section": "7.4",
+   "frequency": "5-6 days/week, ~30 min",
+   "session": {
+    "warmup": [
+     {
+      "exercise": "goblet_pry",
+      "reps": 5
+     },
+     {
+      "exercise": "halo",
+      "reps": "5/direction"
+     },
+     {
+      "exercise": "glute_bridge",
+      "reps": 5
+     },
+     {
+      "rounds": 3
+     }
+    ],
+    "swings": {
+     "exercise": "kb_swing_1h",
+     "sets": 10,
+     "reps": 10,
+     "alternate_hands": true,
+     "time_standard_s": 300,
+     "rule": "kb_swing_rule"
+    },
+    "rest_s": 60,
+    "getups": {
+     "exercise": "turkish_getup",
+     "reps_per_side": 5,
+     "time_standard_s": 600,
+     "rule": "kb_getup_rule",
+     "gate": "shoulder_clearance_partial"
+    }
+   },
+   "standards": {
+    "simple_men_kg": 32,
+    "sinister_men_kg": 48
+   },
+   "step_loading": {
+    "weeks_1_4": "24 kg swings 10x10; get-ups 14 kg 5/5",
+    "weeks_5_8": "add 2 sets/week at 32 kg once purchased; get-ups to 24 kg when gated open",
+    "weeks_9_16": "all 10 sets at 32 kg, then chase 5:00; get-ups 24 kg 5/5 in 10:00 then 32 kg"
+   }
+  }
+ ],
+ "sessions": [
+  {
+   "id": "vo2_4x4",
+   "name": "Norwegian 4x4",
+   "kb_section": "5.5",
+   "structure": [
+    {
+     "phase": "warmup",
+     "min": 10,
+     "zone": "Z1-Z2"
+    },
+    {
+     "phase": "work",
+     "min": 4,
+     "target_hr_pct_max": [
+      90,
+      95
+     ],
+     "target_bpm": [
+      161,
+      172
+     ],
+     "note": "reach target by minute 2"
+    },
+    {
+     "phase": "recover",
+     "min": 3,
+     "target_hr_pct_max": [
+      60,
+      70
+     ]
+    },
+    {
+     "repeat_work_recover": 4
+    },
+    {
+     "phase": "cooldown",
+     "min": 5
+    }
+   ],
+   "modalities": [
+    "bike",
+    "air_bike",
+    "incline_treadmill",
+    "rower",
+    "hill"
+   ],
+   "progression": [
+    "hit target HR earlier in each bout",
+    "then raise watts/pace at the same HR",
+    "3x3 intro in weeks 1-2 after a layoff"
+   ],
+   "frequency": {
+    "cut": 1,
+    "maintenance_or_bulk": 2,
+    "vo2_block": 2
+   }
+  }
+ ],
+ "readiness": {
+  "formula": {
+   "hrv_s": "clamp((hrv_dev + 0.15)/0.20, 0, 1) where hrv_dev=(hrv_today-hrv_7d)/hrv_7d",
+   "sleep_s": "clamp((sleep_h-5.5)/1.5, 0, 1)",
+   "rhr_s": "clamp(1-(rhr_today-rhr_7d-3)/5, 0, 1)",
+   "subj_s": "(subjective_1_5-1)/4 else 0.75",
+   "score": "0.40*hrv_s + 0.25*sleep_s + 0.20*rhr_s + 0.15*subj_s"
+  },
+  "thresholds": {
+   "green": 0.7,
+   "yellow": 0.45
+  },
+  "overrides": [
+   "sleep_h < 5.5 -> max yellow",
+   "self_report sick/injured -> red",
+   "no HealthKit -> self-report only"
+  ],
+  "modifiers": {
+   "green": {
+    "sets_delta": 0,
+    "pr_allowed": true,
+    "conditioning_cap": "Z5"
+   },
+   "yellow": {
+    "sets_delta": -1,
+    "pr_allowed": false,
+    "load_multiplier": 0.9,
+    "conditioning_cap": "Z4",
+    "plyos": false
+   },
+   "red": {
+    "replace_with": "recovery_session",
+    "recovery_session": [
+     "bike_zone2 30-45 min",
+     "daily_10_mobility",
+     "turkish_getup 14kg 2/side",
+     "halo",
+     "kb_swing_2h 5x10 @14kg (optional)"
+    ],
+    "plyos": false,
+    "vo2": false
+   }
+  },
+  "deload_triggers": [
+   "scheduled_week",
+   "two_failed_progressions_same_lift",
+   "readiness_red_x2_in_7d",
+   "rhr_7d >= baseline+7",
+   "hrv_7d <= baseline-15% for 5+ days",
+   "pain_flags_same_joint >= 2 in 7d"
+  ]
+ },
+ "set_budgets": {
+  "cut": {
+   "quads": [
+    10,
+    12
+   ],
+   "hinge": [
+    8,
+    10
+   ],
+   "chest": [
+    6,
+    10
+   ],
+   "back": [
+    12,
+    14
+   ],
+   "delts": [
+    8,
+    10
+   ],
+   "biceps": [
+    6,
+    8
+   ],
+   "triceps": [
+    6,
+    8
+   ],
+   "calves": [
+    4,
+    6
+   ],
+   "core": [
+    6,
+    8
+   ],
+   "grip": [
+    4,
+    6
+   ],
+   "explosive": [
+    10,
+    20
+   ]
+  },
+  "lean_bulk": {
+   "quads": [
+    14,
+    16
+   ],
+   "hinge": [
+    10,
+    14
+   ],
+   "chest": [
+    10,
+    14
+   ],
+   "back": [
+    14,
+    18
+   ],
+   "delts": [
+    12,
+    16
+   ],
+   "biceps": [
+    8,
+    12
+   ],
+   "triceps": [
+    8,
+    12
+   ],
+   "calves": [
+    6,
+    8
+   ],
+   "core": [
+    6,
+    8
+   ],
+   "grip": [
+    6,
+    8
+   ],
+   "explosive": [
+    10,
+    20
+   ]
+  },
+  "power_fight": {
+   "quads": [
+    6,
+    8
+   ],
+   "hinge": [
+    6,
+    8
+   ],
+   "chest": [
+    6,
+    6
+   ],
+   "back": [
+    8,
+    10
+   ],
+   "delts": [
+    6,
+    8
+   ],
+   "biceps": [
+    4,
+    6
+   ],
+   "triceps": [
+    4,
+    6
+   ],
+   "calves": [
+    4,
+    4
+   ],
+   "core": [
+    8,
+    10
+   ],
+   "grip": [
+    4,
+    6
+   ],
+   "explosive": [
+    20,
+    30
+   ]
+  }
+ },
+ "nutrition_day_types": {
+  "cut": {
+   "base_kcal": 2200,
+   "protein_g": 200,
+   "fat_g": 60,
+   "gym_delta": 150,
+   "garage_delta": 0,
+   "rest_delta": -150,
+   "floor_kcal": 1900,
+   "max_loss_rate_pct_bw_per_week": 1.0
+  },
+  "lean_bulk": {
+   "base_kcal": "maintenance+300",
+   "protein_g": 200,
+   "fat_g": "60-75",
+   "gym_delta": 150,
+   "garage_delta": 0,
+   "rest_delta": -150
+  },
+  "travel": {
+   "base_kcal": "maintenance",
+   "protein_g": 200,
+   "defaults": [
+    "Fairlife/Core Power shakes",
+    "Chipotle double chicken",
+    "truck kit staples"
+   ]
+  }
+ },
+ "hr_seed": {
+  "hr_max": 179,
+  "maf_ceiling": 139,
+  "maf_ceiling_rebuilding": 134,
+  "zone_method": "karvonen_if_rhr7d_else_pct"
+ }
+}
