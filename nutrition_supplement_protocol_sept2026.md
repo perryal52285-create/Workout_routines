@@ -62,7 +62,7 @@ Carbs: brown rice, potatoes, oats, fruit, sourdough. Fats: olive oil, nuts, avoc
 - Electrolytes on bag days.
 
 **Tier 3 — testosterone-adjacent, modest evidence**
-- Ashwagandha (KSM-66 or Sensoril) 300–600 mg/day. Best-supported herb for testosterone in men, with some strength data; mechanism is mostly cortisol and sleep. Run 12 weeks on, 4 off. Stop if it flattens mood or motivation. Clear it with endocrinology first so it doesn't muddy the T trend they're tracking.
+- ~~Ashwagandha~~ — **DO NOT USE. Alex is ALLERGIC (confirmed 2026-09-09).** Removed from all protocols. Do not suggest, do not stack, do not revisit.
 - Zinc: never been measured. Test first; supplement 15–25 mg only if low. Above 40 mg/day interferes with copper.
 - Estrogen blockers (DIM, chrysin, etc.): no. Estradiol was normal in April 2026; the issue is total output, not conversion. Fat loss is the only "aromatase" lever that matters here.
 
